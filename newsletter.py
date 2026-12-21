@@ -63,7 +63,7 @@ CATEGORIES = ["대회", "훈련", "영양·회복·연구", "국내"]
 CATEGORY_COLOR = {"대회": 0xE74C3C, "훈련": 0x3498DB, "영양·회복·연구": 0x2ECC71, "국내": 0xF1C40F}
 # 인사이트 칸 이름: '나에게 의미'가 와닿지 않는다는 독자 의견으로 분야마다 맞는 이름을 씀
 INSIGHT_LABEL = {"훈련": "🎯 훈련 목적", "대회": "🏁 참가 포인트",
-                 "영양·회복·연구": "🔬 운동에 주는 의미", "국내": "📍 참여 포인트"}
+                 "영양·회복·연구": "🔬 연구", "국내": "📍 참여 포인트"}
 
 RELEVANCE_KEYWORDS = [
     "crossfit", "cross fit", "크로스핏", "functional fitness", "functional training",
