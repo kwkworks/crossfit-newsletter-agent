@@ -1,0 +1,118 @@
+{
+  "run_at": "2026-12-21T12:42:27.862046+09:00",
+  "options": {
+    "dry_run": true,
+    "inject_error": false
+  },
+  "selection_criteria": "취미로 운동하는 크로스핏 박스 회원이 (1) 오늘 운동에 바로 적용할 수 있거나, (2) 대회 참가·신청을 결정하는 데 필요하거나, (3) 박스에서 이야기할 만한 화제이거나, (4) 운동·영양에 대한 잘못된 상식을 근거로 바로잡아 주는 소식을 고른다. 크로스핏·기능성 피트니스와 무관하거나, 광고·홍보·회원 모집이 목적이거나, 근거 없이 주장만 있는 글은 뺀다.",
+  "collect_log": {
+    "CrossFit 공식": {
+      "raw": 1,
+      "kept": 0,
+      "dropped": {
+        "이미 발송함": 1
+      }
+    },
+    "The Barbell Spin": {
+      "raw": 10,
+      "kept": 2,
+      "dropped": {
+        "이미 발송함": 1,
+        "3일 이전 글": 7
+      }
+    },
+    "PubMed": {
+      "raw": 5,
+      "kept": 2,
+      "dropped": {
+        "이미 발송함": 3
+      }
+    }
+  },
+  "selection": [
+    {
+      "id": "a000",
+      "title": "2026 World Fitness Project Season Results",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 1,
+        "box_talk": 2,
+        "myth_busting": 0
+      },
+      "total": 3,
+      "reason": "2026 World Fitness Project 시즌 결과를 다루어 대회 소식으로 박스에서 이야기할 만하지만, 일반 회원이 바로 참가 신청에 활용하기에는 정보가 부족하고 운동 적용 내용은 없다.",
+      "decision": "탈락: 점수 3 < 기준 4"
+    },
+    {
+      "id": "a001",
+      "title": "FloElite Is Hiring a Content Creator Ahead of 2027 CrossFit Season",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": true,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 1,
+        "myth_busting": 0
+      },
+      "total": 1,
+      "reason": "크로스핏 관련 소식이지만 채용 공고로서 광고 목적이 강하고, 일반 회원이 바로 적용하거나 대회 참가 결정에 도움이 되는 내용은 아니며, 박스에서 가볍게 이야기할 수 있는 정도의 정보임.",
+      "decision": "탈락: 광고·홍보"
+    },
+    {
+      "id": "a002",
+      "title": "Effects of multicomponent exercise on immunity, antibodies, and physical activity in older adults after COVID-19 vaccination: An RCT-feasibility study.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": false,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 0,
+        "myth_busting": 0
+      },
+      "total": 0,
+      "reason": "고령자 대상 COVID-19 백신 후 운동 효과 연구로 크로스핏 일반 회원의 운동 적용이나 대회 정보와 직접 관련이 없다.",
+      "decision": "탈락: 크로스핏과 무관"
+    },
+    {
+      "id": "a003",
+      "title": "Masticatory muscle pain, self-reported bruxism and surface electromyographic indices in CrossFit practitioners and non-practising adults: A cross-sectional study.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 1,
+        "myth_busting": 2
+      },
+      "total": 3,
+      "reason": "크로스핏과 턱 근육 통증 및 이갈이 관련 연구로, 운동과 직접적 연관은 적으나 흔한 통증과 이갈이의 연관성에 대해 근거를 제시해 잘못된 상식을 보완할 수 있어 박스 내에서 가볍게 이야기할 만하다.",
+      "decision": "탈락: 점수 3 < 기준 4"
+    }
+  ],
+  "picked": [],
+  "review_log": [],
+  "publish_result": {
+    "passed": 0,
+    "skipped": 0,
+    "sent": false,
+    "messages": 1,
+    "responses": [],
+    "dry_run": true,
+    "payloads": [
+      {
+        "username": "크로스핏 브리핑",
+        "content": "🏋️ **오늘의 크로스핏 브리핑** · 12월 21일 (월)\n오늘은 검수를 통과한 새 소식이 없어요. 내일 아침에 다시 찾아올게요! 💪"
+      }
+    ]
+  }
+}

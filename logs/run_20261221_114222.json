@@ -1,0 +1,658 @@
+{
+  "run_at": "2026-12-21T11:42:22.981283+09:00",
+  "options": {
+    "dry_run": true,
+    "inject_error": false
+  },
+  "selection_criteria": "취미로 운동하는 크로스핏 박스 회원이 (1) 오늘 운동에 바로 적용할 수 있거나, (2) 대회 참가·신청을 결정하는 데 필요하거나, (3) 박스에서 이야기할 만한 화제이거나, (4) 운동·영양에 대한 잘못된 상식을 근거로 바로잡아 주는 소식을 고른다. 크로스핏·기능성 피트니스와 무관하거나, 광고·홍보·회원 모집이 목적이거나, 근거 없이 주장만 있는 글은 뺀다.",
+  "collect_log": {
+    "CrossFit 공식": {
+      "raw": 1,
+      "kept": 1,
+      "dropped": {}
+    },
+    "The Barbell Spin": {
+      "raw": 10,
+      "kept": 3,
+      "dropped": {
+        "3일 이전 글": 7
+      }
+    },
+    "PubMed": {
+      "raw": 5,
+      "kept": 5,
+      "dropped": {}
+    },
+    "네이버 뉴스": {
+      "raw": 0,
+      "kept": 0,
+      "dropped": {},
+      "error": "NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음 → 건너뜀"
+    },
+    "네이버 블로그": {
+      "raw": 0,
+      "kept": 0,
+      "dropped": {},
+      "error": "NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음 → 건너뜀"
+    }
+  },
+  "selection": [
+    {
+      "id": "a000",
+      "title": "CrossFit 오늘의 WOD (2026-12-21)",
+      "source": "CrossFit 공식",
+      "category": "훈련",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 3,
+        "competition_decision": 1,
+        "box_talk": 2,
+        "myth_busting": 0
+      },
+      "total": 6,
+      "reason": "오늘 바로 적용 가능한 WOD와 난이도별 옵션, 운동 전략이 포함되어 있어 실전 훈련에 유용하며, 박스 회원들과 운동 방법과 전략을 공유하기 좋은 내용이다.",
+      "decision": "선택"
+    },
+    {
+      "id": "a001",
+      "title": "2027 World Fitness Championship Headed to ESPN Wide World of Sports in Orlando",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 2,
+        "box_talk": 2,
+        "myth_busting": 0
+      },
+      "total": 4,
+      "reason": "2027년 월드 피트니스 챔피언십 개최 소식으로 대회 참가 결정과 박스 내 화제로 적합하다.",
+      "decision": "선택"
+    },
+    {
+      "id": "a002",
+      "title": "2026 World Fitness Project Season Results",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 2,
+        "box_talk": 2,
+        "myth_busting": 0
+      },
+      "total": 4,
+      "reason": "2026 World Fitness Project 시즌 결과를 다루어 대회 참가 결정과 박스 내 화제로 적합하지만, 구체적 훈련법이나 영양 정보는 없어 오늘 운동 적용이나 상식 바로잡기 점수는 낮음.",
+      "decision": "선택"
+    },
+    {
+      "id": "a003",
+      "title": "FloElite Is Hiring a Content Creator Ahead of 2027 CrossFit Season",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": true,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 1,
+        "myth_busting": 0
+      },
+      "total": 1,
+      "reason": "크로스핏 관련 콘텐츠 제작자 채용 소식으로 대회 관련 정보 제공과 연관되나, 주로 홍보 목적이므로 적용이나 대회 참가 결정에는 직접적 도움이 적음.",
+      "decision": "탈락: 광고·홍보"
+    },
+    {
+      "id": "a004",
+      "title": "Effectiveness of a sport-specific exercise program for overhead athletes with unilateral subacromial shoulder pain: A pilot randomized controlled trial.",
+      "source": "PubMed",
+      "category": "훈련",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 2,
+        "competition_decision": 1,
+        "box_talk": 2,
+        "myth_busting": 1
+      },
+      "total": 6,
+      "reason": "크로스핏에서 흔한 어깨 통증과 관련된 운동 프로그램 효과를 연구해 오늘 운동에 참고할 수 있고, 어깨 부상 관리에 대해 박스에서 이야기할 만하며, 표준 재활만으로는 부족할 수 있다는 점을 근거로 잘못된 상식을 일부 바로잡는다.",
+      "decision": "선택"
+    },
+    {
+      "id": "a005",
+      "title": "Effects of multicomponent exercise on immunity, antibodies, and physical activity in older adults after COVID-19 vaccination: An RCT-feasibility study.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": false,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 0,
+        "myth_busting": 0
+      },
+      "total": 0,
+      "reason": "노년층의 COVID-19 백신 접종 후 다중운동 프로그램 효과를 다룬 연구로 크로스핏과 직접 관련이 없고, 운동 적용이나 대회, 박스 화제와도 거리가 있음.",
+      "decision": "탈락: 크로스핏과 무관"
+    },
+    {
+      "id": "a006",
+      "title": "Masticatory muscle pain, self-reported bruxism and surface electromyographic indices in CrossFit practitioners and non-practising adults: A cross-sectional study.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 2,
+        "myth_busting": 1
+      },
+      "total": 3,
+      "reason": "크로스핏 수행자와 비수행자의 저작근 통증과 이갈이 관련 연구로, 운동과 관련된 근육 통증에 대한 오해를 바로잡고 박스에서 이야기할 만한 흥미로운 주제이기 때문이다.",
+      "decision": "탈락: 점수 3 < 기준 4"
+    },
+    {
+      "id": "a007",
+      "title": "CrossFit® for Health Promotion and Sustained Physical Activity: A Conceptual Decision-Support Framework for Individualized Exercise Management.",
+      "source": "PubMed",
+      "category": "훈련",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 1,
+        "competition_decision": 0,
+        "box_talk": 2,
+        "myth_busting": 2
+      },
+      "total": 5,
+      "reason": "CrossFit 참여자의 안전과 개인 맞춤형 운동 관리를 위한 의사결정 지원 프레임워크를 제안하여 운동 적용과 잘못된 상식을 바로잡는 데 도움이 되며, 박스 내에서 건강한 운동 방법 논의 주제로 적합하다.",
+      "decision": "탈락: '훈련' 분야 2건 초과"
+    },
+    {
+      "id": "a008",
+      "title": "Heart rate variability versus cardiovascular function markers: sensitivity to a sustained training block in cross-training competitors.",
+      "source": "PubMed",
+      "category": "훈련",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 1,
+        "competition_decision": 2,
+        "box_talk": 2,
+        "myth_busting": 1
+      },
+      "total": 6,
+      "reason": "심박변이도(HRV)가 고강도 기능성 트레이닝에 따른 생리적 적응을 더 민감하게 반영한다는 연구 결과로, 훈련 모니터링과 대회 준비에 참고할 수 있어 적용과 대회 결정에 도움이 되고, 박스 내에서 훈련 적응 평가 방법에 관한 흥미로운 화제로 활용 가능하며, 전통적 심혈관 지표만으로는 적응 상태를 정확히 판단하기 어렵다는 점에서 잘못된 상식을 일부 바로잡는다.",
+      "decision": "탈락: '훈련' 분야 2건 초과"
+    }
+  ],
+  "picked": [
+    {
+      "source": "CrossFit 공식",
+      "source_type": "사이트맵+본문",
+      "category_hint": "훈련",
+      "title": "CrossFit 오늘의 WOD (2026-12-21)",
+      "url": "https://www.crossfit.com/261221",
+      "published": "2026-12-21T11:41:31.708373+09:00",
+      "summary": "10 rounds for time of:\n25 double-unders\n5 box jumps\n1 legless rope climb to 15 feet\n♀ 24-inch box\n♂ 30-inch box\nPost time to comments.\nStimulus and Strategy:\nToday's workout moves fast and is intentionally built so the jumping piles up. The double-unders feed into the box jumps, which feed into the jump to the rope for the legless rope climb. Expect your grip to become a factor between the jump rope and the climbing rope. Aim to finish each round in 1:10 or faster, and don't get stuck on any one movement.\nIntermediate option:\n7 rounds for time of:\n25 double-unders\n5 box jumps\n1 rope climb to 15 feet\n♀ 20-inch box\n♂ 24-inch box\nBeginner option:\n5 rounds for time of:\n25 single-unders\n5 box jumps or step-ups\n2 pull-to-stands\n♀ 12-inch box\n♂ 12-inch box\nResources:\nThe Double-Under\nThe Box Jump\nThe Legless Rope Climb\nThe Rope Climb (Basket)\nThe Rope Climb (Wrapping)\nThe Single-Under\nThe Box Step-Up\nThe Pull-to-Stand\nFind a gym near you:\nView the CrossFit map\nComments on 261221\n0 Comments",
+      "fulltext_allowed": false,
+      "id": "a000",
+      "category": "훈련",
+      "score": 6,
+      "status": "pass",
+      "attempts": 1,
+      "evidence_source": "공식 페이지 본문",
+      "draft": {
+        "headline": "10라운드 점프+로프 등반 WOD 소개",
+        "summary": "오늘의 WOD는 25회 더블 언더, 5회 박스 점프, 1회 15피트 무다리 로프 등반을 10라운드 진행하는 고강도 운동입니다. 중급과 초보자용 변형도 제공되어 각자의 수준에 맞게 수행할 수 있습니다.",
+        "insight": "이 운동은 점프와 로프 등반이 연속되며 그립력이 중요한 요소가 되므로, 오늘 운동이나 박스 내 대화에서 그립 관리의 중요성을 이야기할 때 활용할 수 있습니다.",
+        "key_facts": [
+          {
+            "label": "운동 구성",
+            "value": "25 double-unders, 5 box jumps, 1 legless rope climb to 15 feet, 10 rounds",
+            "evidence_quote": "10 rounds for time of: 25 double-unders 5 box jumps 1 legless rope climb to 15 feet"
+          },
+          {
+            "label": "박스 높이(남녀)",
+            "value": "♀ 24-inch box, ♂ 30-inch box",
+            "evidence_quote": "♀ 24-inch box ♂ 30-inch box"
+          },
+          {
+            "label": "중급 옵션",
+            "value": "7 rounds, 25 double-unders, 5 box jumps, 1 rope climb to 15 feet, ♀ 20-inch box, ♂ 24-inch box",
+            "evidence_quote": "Intermediate option: 7 rounds for time of: 25 double-unders 5 box jumps 1 rope climb to 15 feet ♀ 20-inch box ♂ 24-inch box"
+          },
+          {
+            "label": "초보 옵션",
+            "value": "5 rounds, 25 single-unders, 5 box jumps or step-ups, 2 pull-to-stands, ♀ 12-inch box, ♂ 12-inch box",
+            "evidence_quote": "Beginner option: 5 rounds for time of: 25 single-unders 5 box jumps or step-ups 2 pull-to-stands ♀ 12-inch box ♂ 12-inch box"
+          }
+        ]
+      },
+      "problems": []
+    },
+    {
+      "source": "PubMed",
+      "source_type": "API",
+      "category_hint": "영양·회복·연구",
+      "title": "Effectiveness of a sport-specific exercise program for overhead athletes with unilateral subacromial shoulder pain: A pilot randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200302/",
+      "published": "2026-12-21T11:41:38.459845+09:00",
+      "summary": "[Journal of bodywork and movement therapies] BACKGROUND: Subacromial shoulder pain (SASP) is common in CrossFit® athletes due to high-velocity overhead demands, potentially leading to range of motion (ROM) deficits and strength imbalances not fully addressed by standard rehabilitation. This pilot randomized controlled trial compared a 6-week sport-specific multimodal exercise program with a scapular stability program. METHODS: Twenty-four participants with unilateral SASP were assessed at baseline, 6 weeks, and 12 weeks. The primary outcome was the Shoulder Pain and Disability Index (SPADI). Secondary outcomes included glenohumeral ROM, isometric rotator cuff strength, rate of force development (RFD), force-velocity profile, and asymmetry indices. Both groups completed 18 unsupervised sessions integrated into regular training. Data were analyzed using linear mixed models. Benjamini-Hochberg false-discovery-rate correction was applied to secondary group × time interaction tests. RESULTS: Eighteen participants completed the study and were included in the analyses. Both groups showed significant improvements over time in SPADI total (p < 0.001), pain (p < 0.001), and disability (p = 0.036), with no group or interaction effects. Significant unadjusted group × time interactions were identified for total-ROM asymmetry, external-rotation strength asymmetry, and internal-rotation RFDmax asymmetry. However, none remained statistically significant after Benjamini-Hochberg correction. CONCLUSIONS: Both programs were associated with improvements in shoulder pain and disability over time, but the sport-specific multimodal program did not demonstrate superiority over the scapular stability program. The findings are preliminary, and their clinical importance remains uncertain because of the small sample, incomplete follow-up, and imprecision of the estimates.",
+      "fulltext_allowed": false,
+      "id": "a004",
+      "category": "훈련",
+      "score": 6,
+      "status": "pass",
+      "attempts": 2,
+      "evidence_source": "RSS/API 요약",
+      "draft": {
+        "headline": "어깨 통증 완화 위한 6주 스포츠 특화 운동법",
+        "summary": "일측성 쇄골하 어깨 통증이 있는 운동선수 18명을 대상으로 6주간 스포츠 특화 다중운동 프로그램과 견갑골 안정화 프로그램을 비교했다. 두 프로그램 모두 어깨 통증과 장애 지표가 시간이 지남에 따라 개선되었으나, 스포츠 특화 프로그램이 견갑골 안정화 프로그램보다 우월하지는 않았다.",
+        "insight": "크로스핏 회원 중 어깨 통증을 겪는 분들은 6주간의 스포츠 특화 운동이나 견갑골 안정화 운동을 꾸준히 병행하면 통증과 기능 개선에 도움이 될 수 있음을 알고, 오늘 운동 계획에 참고하거나 박스 내 대화 소재로 활용할 수 있다.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "일측성 쇄골하 어깨 통증이 있는 18명",
+            "evidence_quote": "Eighteen participants completed the study and were included in the analyses."
+          },
+          {
+            "label": "운동 기간 및 세션",
+            "value": "6주간, 18회 비감독 세션",
+            "evidence_quote": "Both groups completed 18 unsupervised sessions integrated into regular training."
+          },
+          {
+            "label": "주요 결과",
+            "value": "두 프로그램 모두 어깨 통증과 장애 개선에 효과적",
+            "evidence_quote": "Both groups showed significant improvements over time in SPADI total (p < 0.001), pain (p < 0.001), and disability (p = 0.036), with no group or interaction effects."
+          },
+          {
+            "label": "스포츠 특화 프로그램 우월성",
+            "value": "우월성 입증되지 않음",
+            "evidence_quote": "The sport-specific multimodal program did not demonstrate superiority over the scapular stability program."
+          }
+        ]
+      },
+      "problems": []
+    },
+    {
+      "source": "The Barbell Spin",
+      "source_type": "RSS",
+      "category_hint": "대회",
+      "title": "2027 World Fitness Championship Headed to ESPN Wide World of Sports in Orlando",
+      "url": "https://thebarbellspin.com/competition/2027-world-fitness-championship-headed-to-espn-wide-world-of-sports-in-orlando/",
+      "published": "2026-12-20T16:48:23+00:00",
+      "summary": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida (it’s technically in Kissimmee, Florida…a suburb of Orlando). After two years of wrapping up the season in Copenhagen, the World Fitness Project, under its new season format, will host the grand finale in the United States. The […] The post 2027 World Fitness Championship Headed to ESPN Wide World of Sports in Orlando appeared first on The Barbell Spin .",
+      "fulltext_allowed": true,
+      "id": "a001",
+      "category": "대회",
+      "score": 4,
+      "status": "pass",
+      "attempts": 1,
+      "evidence_source": "RSS/API 요약 + 원문",
+      "draft": {
+        "headline": "2027 월드 피트니스 챔피언십, 올랜도 개최",
+        "summary": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN Wide World of Sports Complex에서 열린다. 선수들은 18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.",
+        "insight": "취미로 크로스핏을 하는 독자들은 이 대회 일정을 참고해 출전 자격 획득을 위한 시리즈 이벤트 참가 계획을 세우거나, 박스 내 대회 관련 대화 소재로 활용할 수 있다.",
+        "key_facts": [
+          {
+            "label": "대회 이름",
+            "value": "2027 World Fitness Championship",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida"
+          },
+          {
+            "label": "개최 기간",
+            "value": "December 2-5, 2027",
+            "evidence_quote": "The ESPN Wide World of Sports Complex will host the Pro individuals, teams, masters, duos, next gen and community divisions over four days on December 2-5, 2027."
+          },
+          {
+            "label": "개최 장소",
+            "value": "ESPN Wide World of Sports Complex, Orlando, Florida",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida (it’s technically in Kissimmee, Florida…a suburb of Orlando)."
+          },
+          {
+            "label": "참가 자격",
+            "value": "18 WFP Series Events 중 하나를 통해 자격 획득, 2026 시즌 상위 20위 선수 자동 출전",
+            "evidence_quote": "Athletes will qualify for the 2027 World Fitness Championship through one of the 18 WFP Series Events throughout the calendar year. That is, if they did not finish in the top 20 of the 2026 season standings."
+          }
+        ]
+      },
+      "problems": []
+    },
+    {
+      "source": "The Barbell Spin",
+      "source_type": "RSS",
+      "category_hint": "대회",
+      "title": "2026 World Fitness Project Season Results",
+      "url": "https://thebarbellspin.com/competition/2026-world-fitness-project-season-results/",
+      "published": "2026-12-20T16:29:51+00:00",
+      "summary": "That’s a wrap on the 2026 World Fitness Project season. After two Tour Stops and the Finals this weekend in Copenhagen, James Sprague and Aimee Cringle took home the season title. But while Cringle earned the most points in Copenhagen on her way to the championship, it was a different story for the men. Gui […] The post 2026 World Fitness Project Season Results appeared first on The Barbell Spin .",
+      "fulltext_allowed": true,
+      "id": "a002",
+      "category": "대회",
+      "score": 4,
+      "status": "pass",
+      "attempts": 2,
+      "evidence_source": "RSS/API 요약 + 원문",
+      "draft": {
+        "headline": "2026 World Fitness Project 시즌 결과 발표",
+        "summary": "2026 World Fitness Project 시즌이 코펜하겐에서 열린 결승을 끝으로 마무리되었습니다. 여성 부문 시즌 우승은 Aimee Cringle, 남성 부문 시즌 우승은 James Sprague가 차지했으며, 코펜하겐 결승에서는 Gui Malheiros가 남성 부문 우승을 했습니다. 상위 20위 이내 선수들은 2027년 프로 카드를 받고 2027년 월드 피트니스 챔피언십에 자동 출전 자격을 획득합니다.",
+        "insight": "이번 시즌 결과는 대회 참가를 준비하는 취미 크로스피터에게 시즌 포인트의 중요성과 프로 카드 획득 기회를 알려줍니다. 대회 신청이나 박스 내 대화에서 시즌 포인트와 프로 카드 자격에 대해 이야기할 때 유용합니다.",
+        "key_facts": [
+          {
+            "label": "대회 이름",
+            "value": "2026 World Fitness Project",
+            "evidence_quote": "That’s a wrap on the 2026 World Fitness Project season."
+          },
+          {
+            "label": "결승 장소",
+            "value": "코펜하겐",
+            "evidence_quote": "the Finals this weekend in Copenhagen"
+          },
+          {
+            "label": "여성 시즌 우승자",
+            "value": "Aimee Cringle",
+            "evidence_quote": "James Sprague and Aimee Cringle took home the season title."
+          },
+          {
+            "label": "남성 시즌 우승자",
+            "value": "James Sprague",
+            "evidence_quote": "James Sprague and Aimee Cringle took home the season title."
+          }
+        ]
+      },
+      "problems": []
+    }
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "id": "a000",
+      "headline": "10라운드 점프+로프 등반 WOD 소개",
+      "attempt": 1,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "10라운드 점프+로프 등반 WOD 소개",
+        "summary": "오늘의 WOD는 25회 더블 언더, 5회 박스 점프, 1회 15피트 무다리 로프 등반을 10라운드 진행하는 고강도 운동입니다. 중급과 초보자용 변형도 제공되어 각자의 수준에 맞게 수행할 수 있습니다.",
+        "insight": "이 운동은 점프와 로프 등반이 연속되며 그립력이 중요한 요소가 되므로, 오늘 운동이나 박스 내 대화에서 그립 관리의 중요성을 이야기할 때 활용할 수 있습니다.",
+        "key_facts": [
+          {
+            "label": "운동 구성",
+            "value": "25 double-unders, 5 box jumps, 1 legless rope climb to 15 feet, 10 rounds",
+            "evidence_quote": "10 rounds for time of: 25 double-unders 5 box jumps 1 legless rope climb to 15 feet"
+          },
+          {
+            "label": "박스 높이(남녀)",
+            "value": "♀ 24-inch box, ♂ 30-inch box",
+            "evidence_quote": "♀ 24-inch box ♂ 30-inch box"
+          },
+          {
+            "label": "중급 옵션",
+            "value": "7 rounds, 25 double-unders, 5 box jumps, 1 rope climb to 15 feet, ♀ 20-inch box, ♂ 24-inch box",
+            "evidence_quote": "Intermediate option: 7 rounds for time of: 25 double-unders 5 box jumps 1 rope climb to 15 feet ♀ 20-inch box ♂ 24-inch box"
+          },
+          {
+            "label": "초보 옵션",
+            "value": "5 rounds, 25 single-unders, 5 box jumps or step-ups, 2 pull-to-stands, ♀ 12-inch box, ♂ 12-inch box",
+            "evidence_quote": "Beginner option: 5 rounds for time of: 25 single-unders 5 box jumps or step-ups 2 pull-to-stands ♀ 12-inch box ♂ 12-inch box"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "id": "a004",
+      "headline": "어깨 통증 완화 위한 6주 스포츠 특화 운동법",
+      "attempt": 1,
+      "injected_error": false,
+      "code_problems": [
+        "근거 자료에 없는 숫자: 24, 3"
+      ],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "실패 → 다시 쓰기 (1/3번째 시도였음)",
+      "draft": {
+        "headline": "어깨 통증 완화 위한 6주 스포츠 특화 운동법",
+        "summary": "단측 쇄골하 어깨 통증이 있는 크로스핏 선수 24명을 대상으로 6주간 스포츠 특화 다중 운동 프로그램과 견갑 안정화 프로그램을 비교했다. 두 프로그램 모두 어깨 통증과 장애 지수(SPADI)를 유의하게 개선했으나, 스포츠 특화 프로그램이 견갑 안정화 프로그램보다 우월하지는 않았다.",
+        "insight": "크로스핏에서 어깨 통증을 겪는 회원이라면 6주간 주 3회 통합 운동 프로그램을 통해 통증 완화와 기능 개선을 기대할 수 있음을 알 수 있다. 오늘 운동이나 박스 내 대화에서 어깨 재활법으로 참고하기 적합하다.",
+        "key_facts": [
+          {
+            "label": "대상",
+            "value": "단측 쇄골하 어깨 통증이 있는 크로스핏 선수 24명",
+            "evidence_quote": "Twenty-four participants with unilateral SASP were assessed at baseline, 6 weeks, and 12 weeks."
+          },
+          {
+            "label": "운동 프로그램 기간 및 횟수",
+            "value": "6주간 18회 비감독 세션",
+            "evidence_quote": "Both groups completed 18 unsupervised sessions integrated into regular training."
+          },
+          {
+            "label": "주요 결과",
+            "value": "어깨 통증 및 장애 지수(SPADI) 유의한 개선",
+            "evidence_quote": "Both groups showed significant improvements over time in SPADI total (p < 0.001), pain (p < 0.001), and disability (p = 0.036)"
+          },
+          {
+            "label": "스포츠 특화 프로그램 우월성",
+            "value": "우월성 입증되지 않음",
+            "evidence_quote": "the sport-specific multimodal program did not demonstrate superiority over the scapular stability program."
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "id": "a001",
+      "headline": "2027 월드 피트니스 챔피언십, 올랜도 개최",
+      "attempt": 1,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "2027 월드 피트니스 챔피언십, 올랜도 개최",
+        "summary": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN Wide World of Sports Complex에서 열린다. 선수들은 18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.",
+        "insight": "취미로 크로스핏을 하는 독자들은 이 대회 일정을 참고해 출전 자격 획득을 위한 시리즈 이벤트 참가 계획을 세우거나, 박스 내 대회 관련 대화 소재로 활용할 수 있다.",
+        "key_facts": [
+          {
+            "label": "대회 이름",
+            "value": "2027 World Fitness Championship",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida"
+          },
+          {
+            "label": "개최 기간",
+            "value": "December 2-5, 2027",
+            "evidence_quote": "The ESPN Wide World of Sports Complex will host the Pro individuals, teams, masters, duos, next gen and community divisions over four days on December 2-5, 2027."
+          },
+          {
+            "label": "개최 장소",
+            "value": "ESPN Wide World of Sports Complex, Orlando, Florida",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida (it’s technically in Kissimmee, Florida…a suburb of Orlando)."
+          },
+          {
+            "label": "참가 자격",
+            "value": "18 WFP Series Events 중 하나를 통해 자격 획득, 2026 시즌 상위 20위 선수 자동 출전",
+            "evidence_quote": "Athletes will qualify for the 2027 World Fitness Championship through one of the 18 WFP Series Events throughout the calendar year. That is, if they did not finish in the top 20 of the 2026 season standings."
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "id": "a002",
+      "headline": "2026 World Fitness Project 시즌 결과 발표",
+      "attempt": 1,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [
+        "요약에서 '남성 부문 우승은 James Sprague'라고 했으나, 근거 자료에 따르면 James Sprague가 시즌 우승자이지만 코펜하겐 결승에서는 Gui Malheiros가 우승했으며, 시즌 최종 순위 1위가 James Sprague임을 명확히 구분하지 않아 혼동을 줄 수 있음. 즉, '남성 부문 우승' 표현이 모호하거나 부정확함."
+      ],
+      "llm_error": null,
+      "outcome": "실패 → 다시 쓰기 (1/3번째 시도였음)",
+      "draft": {
+        "headline": "2026 World Fitness Project 시즌 결과 발표",
+        "summary": "2026 World Fitness Project 시즌이 코펜하겐에서 열린 두 번의 투어 스톱과 결승전을 끝으로 마무리되었습니다. 여성 부문 우승은 Aimee Cringle, 남성 부문 우승은 James Sprague가 차지했으며, 상위 20명은 2027년 프로 카드를 받고 2027 World Fitness Championship에 자동 출전 자격을 얻게 됩니다.",
+        "insight": "이번 시즌 결과는 대회 참가를 준비하는 크로스피터에게 상위권 진입이 프로 카드 획득과 다음 시즌 출전권으로 이어진다는 점을 알려줍니다. 대회 신청과 대회 관련 대화에서 유용한 정보가 될 수 있습니다.",
+        "key_facts": [
+          {
+            "label": "대회 이름",
+            "value": "2026 World Fitness Project",
+            "evidence_quote": "That’s a wrap on the 2026 World Fitness Project season."
+          },
+          {
+            "label": "결승 장소",
+            "value": "코펜하겐",
+            "evidence_quote": "After two Tour Stops and the Finals this weekend in Copenhagen"
+          },
+          {
+            "label": "여성 시즌 우승자",
+            "value": "Aimee Cringle",
+            "evidence_quote": "James Sprague and Aimee Cringle took home the season title."
+          },
+          {
+            "label": "남성 시즌 우승자",
+            "value": "James Sprague",
+            "evidence_quote": "James Sprague and Aimee Cringle took home the season title."
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "id": "a004",
+      "headline": "어깨 통증 완화 위한 6주 스포츠 특화 운동법",
+      "attempt": 2,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "어깨 통증 완화 위한 6주 스포츠 특화 운동법",
+        "summary": "일측성 쇄골하 어깨 통증이 있는 운동선수 18명을 대상으로 6주간 스포츠 특화 다중운동 프로그램과 견갑골 안정화 프로그램을 비교했다. 두 프로그램 모두 어깨 통증과 장애 지표가 시간이 지남에 따라 개선되었으나, 스포츠 특화 프로그램이 견갑골 안정화 프로그램보다 우월하지는 않았다.",
+        "insight": "크로스핏 회원 중 어깨 통증을 겪는 분들은 6주간의 스포츠 특화 운동이나 견갑골 안정화 운동을 꾸준히 병행하면 통증과 기능 개선에 도움이 될 수 있음을 알고, 오늘 운동 계획에 참고하거나 박스 내 대화 소재로 활용할 수 있다.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "일측성 쇄골하 어깨 통증이 있는 18명",
+            "evidence_quote": "Eighteen participants completed the study and were included in the analyses."
+          },
+          {
+            "label": "운동 기간 및 세션",
+            "value": "6주간, 18회 비감독 세션",
+            "evidence_quote": "Both groups completed 18 unsupervised sessions integrated into regular training."
+          },
+          {
+            "label": "주요 결과",
+            "value": "두 프로그램 모두 어깨 통증과 장애 개선에 효과적",
+            "evidence_quote": "Both groups showed significant improvements over time in SPADI total (p < 0.001), pain (p < 0.001), and disability (p = 0.036), with no group or interaction effects."
+          },
+          {
+            "label": "스포츠 특화 프로그램 우월성",
+            "value": "우월성 입증되지 않음",
+            "evidence_quote": "The sport-specific multimodal program did not demonstrate superiority over the scapular stability program."
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "id": "a002",
+      "headline": "2026 World Fitness Project 시즌 결과 발표",
+      "attempt": 2,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "2026 World Fitness Project 시즌 결과 발표",
+        "summary": "2026 World Fitness Project 시즌이 코펜하겐에서 열린 결승을 끝으로 마무리되었습니다. 여성 부문 시즌 우승은 Aimee Cringle, 남성 부문 시즌 우승은 James Sprague가 차지했으며, 코펜하겐 결승에서는 Gui Malheiros가 남성 부문 우승을 했습니다. 상위 20위 이내 선수들은 2027년 프로 카드를 받고 2027년 월드 피트니스 챔피언십에 자동 출전 자격을 획득합니다.",
+        "insight": "이번 시즌 결과는 대회 참가를 준비하는 취미 크로스피터에게 시즌 포인트의 중요성과 프로 카드 획득 기회를 알려줍니다. 대회 신청이나 박스 내 대화에서 시즌 포인트와 프로 카드 자격에 대해 이야기할 때 유용합니다.",
+        "key_facts": [
+          {
+            "label": "대회 이름",
+            "value": "2026 World Fitness Project",
+            "evidence_quote": "That’s a wrap on the 2026 World Fitness Project season."
+          },
+          {
+            "label": "결승 장소",
+            "value": "코펜하겐",
+            "evidence_quote": "the Finals this weekend in Copenhagen"
+          },
+          {
+            "label": "여성 시즌 우승자",
+            "value": "Aimee Cringle",
+            "evidence_quote": "James Sprague and Aimee Cringle took home the season title."
+          },
+          {
+            "label": "남성 시즌 우승자",
+            "value": "James Sprague",
+            "evidence_quote": "James Sprague and Aimee Cringle took home the season title."
+          }
+        ]
+      }
+    }
+  ],
+  "publish_result": {
+    "passed": 4,
+    "skipped": 0,
+    "sent": false,
+    "messages": 1,
+    "responses": [],
+    "dry_run": true,
+    "payloads": [
+      {
+        "username": "크로스핏 브리핑",
+        "embeds": [
+          {
+            "title": "[훈련] 10라운드 점프+로프 등반 WOD 소개",
+            "url": "https://www.crossfit.com/261221",
+            "description": "오늘의 WOD는 25회 더블 언더, 5회 박스 점프, 1회 15피트 무다리 로프 등반을 10라운드 진행하는 고강도 운동입니다. 중급과 초보자용 변형도 제공되어 각자의 수준에 맞게 수행할 수 있습니다.\n\n💡 **나에게 의미**\n이 운동은 점프와 로프 등반이 연속되며 그립력이 중요한 요소가 되므로, 오늘 운동이나 박스 내 대화에서 그립 관리의 중요성을 이야기할 때 활용할 수 있습니다.\n\n📌 **핵심 정보**\n• **운동 구성**: 25 double-unders, 5 box jumps, 1 legless rope climb to 15 feet, 10 rounds\n• **박스 높이(남녀)**: ♀ 24-inch box, ♂ 30-inch box\n• **중급 옵션**: 7 rounds, 25 double-unders, 5 box jumps, 1 rope climb to 15 feet, ♀ 20-inch box, ♂ 24-inch box\n• **초보 옵션**: 5 rounds, 25 single-unders, 5 box jumps or step-ups, 2 pull-to-stands, ♀ 12-inch box, ♂ 12-inch box",
+            "color": 3447003,
+            "footer": {
+              "text": "출처: CrossFit 공식 · 근거: 공식 페이지 본문"
+            }
+          },
+          {
+            "title": "[훈련] 어깨 통증 완화 위한 6주 스포츠 특화 운동법",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43200302/",
+            "description": "일측성 쇄골하 어깨 통증이 있는 운동선수 18명을 대상으로 6주간 스포츠 특화 다중운동 프로그램과 견갑골 안정화 프로그램을 비교했다. 두 프로그램 모두 어깨 통증과 장애 지표가 시간이 지남에 따라 개선되었으나, 스포츠 특화 프로그램이 견갑골 안정화 프로그램보다 우월하지는 않았다.\n\n💡 **나에게 의미**\n크로스핏 회원 중 어깨 통증을 겪는 분들은 6주간의 스포츠 특화 운동이나 견갑골 안정화 운동을 꾸준히 병행하면 통증과 기능 개선에 도움이 될 수 있음을 알고, 오늘 운동 계획에 참고하거나 박스 내 대화 소재로 활용할 수 있다.\n\n📌 **핵심 정보**\n• **연구 대상**: 일측성 쇄골하 어깨 통증이 있는 18명\n• **운동 기간 및 세션**: 6주간, 18회 비감독 세션\n• **주요 결과**: 두 프로그램 모두 어깨 통증과 장애 개선에 효과적\n• **스포츠 특화 프로그램 우월성**: 우월성 입증되지 않음",
+            "color": 3447003,
+            "footer": {
+              "text": "출처: PubMed · 근거: RSS/API 요약"
+            }
+          },
+          {
+            "title": "[대회] 2027 월드 피트니스 챔피언십, 올랜도 개최",
+            "url": "https://thebarbellspin.com/competition/2027-world-fitness-championship-headed-to-espn-wide-world-of-sports-in-orlando/",
+            "description": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN Wide World of Sports Complex에서 열린다. 선수들은 18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.\n\n💡 **나에게 의미**\n취미로 크로스핏을 하는 독자들은 이 대회 일정을 참고해 출전 자격 획득을 위한 시리즈 이벤트 참가 계획을 세우거나, 박스 내 대회 관련 대화 소재로 활용할 수 있다.\n\n📌 **핵심 정보**\n• **대회 이름**: 2027 World Fitness Championship\n• **개최 기간**: December 2-5, 2027\n• **개최 장소**: ESPN Wide World of Sports Complex, Orlando, Florida\n• **참가 자격**: 18 WFP Series Events 중 하나를 통해 자격 획득, 2026 시즌 상위 20위 선수 자동 출전",
+            "color": 15158332,
+            "footer": {
+              "text": "출처: The Barbell Spin · 근거: RSS/API 요약 + 원문"
+            }
+          },
+          {
+            "title": "[대회] 2026 World Fitness Project 시즌 결과 발표",
+            "url": "https://thebarbellspin.com/competition/2026-world-fitness-project-season-results/",
+            "description": "2026 World Fitness Project 시즌이 코펜하겐에서 열린 결승을 끝으로 마무리되었습니다. 여성 부문 시즌 우승은 Aimee Cringle, 남성 부문 시즌 우승은 James Sprague가 차지했으며, 코펜하겐 결승에서는 Gui Malheiros가 남성 부문 우승을 했습니다. 상위 20위 이내 선수들은 2027년 프로 카드를 받고 2027년 월드 피트니스 챔피언십에 자동 출전 자격을 획득합니다.\n\n💡 **나에게 의미**\n이번 시즌 결과는 대회 참가를 준비하는 취미 크로스피터에게 시즌 포인트의 중요성과 프로 카드 획득 기회를 알려줍니다. 대회 신청이나 박스 내 대화에서 시즌 포인트와 프로 카드 자격에 대해 이야기할 때 유용합니다.\n\n📌 **핵심 정보**\n• **대회 이름**: 2026 World Fitness Project\n• **결승 장소**: 코펜하겐\n• **여성 시즌 우승자**: Aimee Cringle\n• **남성 시즌 우승자**: James Sprague",
+            "color": 15158332,
+            "footer": {
+              "text": "출처: The Barbell Spin · 근거: RSS/API 요약 + 원문"
+            }
+          }
+        ],
+        "content": "🏋️ **오늘의 크로스핏 브리핑** · 12월 21일 (월)\n오늘 고른 소식 4건 · 모든 요약은 원문 근거와 자동 대조했어요."
+      }
+    ]
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "run_at": "2026-12-21T12:20:27.437290+09:00",
+  "options": {
+    "dry_run": false,
+    "inject_error": false
+  },
+  "selection_criteria": "취미로 운동하는 크로스핏 박스 회원이 (1) 오늘 운동에 바로 적용할 수 있거나, (2) 대회 참가·신청을 결정하는 데 필요하거나, (3) 박스에서 이야기할 만한 화제이거나, (4) 운동·영양에 대한 잘못된 상식을 근거로 바로잡아 주는 소식을 고른다. 크로스핏·기능성 피트니스와 무관하거나, 광고·홍보·회원 모집이 목적이거나, 근거 없이 주장만 있는 글은 뺀다.",
+  "collect_log": {
+    "CrossFit 공식": {
+      "raw": 1,
+      "kept": 0,
+      "dropped": {
+        "이미 발송함": 1
+      }
+    },
+    "The Barbell Spin": {
+      "raw": 10,
+      "kept": 2,
+      "dropped": {
+        "이미 발송함": 1,
+        "3일 이전 글": 7
+      }
+    },
+    "PubMed": {
+      "raw": 5,
+      "kept": 3,
+      "dropped": {
+        "이미 발송함": 2
+      }
+    }
+  },
+  "selection": [
+    {
+      "id": "a000",
+      "title": "2026 World Fitness Project Season Results",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 1,
+        "box_talk": 2,
+        "myth_busting": 0
+      },
+      "total": 3,
+      "reason": "2026 World Fitness Project 시즌 결과를 다루어 대회 소식으로 박스에서 이야기할 만하지만, 일반 회원이 바로 참가 신청하는 정보는 없고 운동 적용 정보도 없다.",
+      "decision": "탈락: 점수 3 < 기준 4"
+    },
+    {
+      "id": "a001",
+      "title": "FloElite Is Hiring a Content Creator Ahead of 2027 CrossFit Season",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": true,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 1,
+        "myth_busting": 0
+      },
+      "total": 1,
+      "reason": "크로스핏 관련 소식이지만 채용 공고로 회원 운동이나 대회 참가 결정에 직접 도움이 되지 않아 홍보성 기사로 분류됨.",
+      "decision": "탈락: 광고·홍보"
+    },
+    {
+      "id": "a002",
+      "title": "Effects of multicomponent exercise on immunity, antibodies, and physical activity in older adults after COVID-19 vaccination: An RCT-feasibility study.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": false,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 0,
+        "myth_busting": 0
+      },
+      "total": 0,
+      "reason": "고령자 대상 COVID-19 백신 후 면역과 운동 효과 연구로 크로스핏 일반 회원의 운동 적용이나 대회 정보와 직접 관련이 없다.",
+      "decision": "탈락: 크로스핏과 무관"
+    },
+    {
+      "id": "a003",
+      "title": "Masticatory muscle pain, self-reported bruxism and surface electromyographic indices in CrossFit practitioners and non-practising adults: A cross-sectional study.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 1,
+        "myth_busting": 2
+      },
+      "total": 3,
+      "reason": "크로스핏과 턱 근육 통증 및 이갈이 관련 연구로, 운동과 직접적 연관은 적으나 흔한 통증과 이갈이 상식에 근거를 보완해 회원 간 대화거리로 활용 가능하다.",
+      "decision": "탈락: 점수 3 < 기준 4"
+    },
+    {
+      "id": "a004",
+      "title": "Heart rate variability versus cardiovascular function markers: sensitivity to a sustained training block in cross-training competitors.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 1,
+        "competition_decision": 0,
+        "box_talk": 2,
+        "myth_busting": 2
+      },
+      "total": 5,
+      "reason": "크로스 트레이닝 선수들의 심박변이도(HRV)가 전통적 심혈관 지표보다 고강도 훈련 적응을 더 민감하게 반영한다는 연구 결과로, 회복 모니터링에 참고할 수 있고 심박수만으로 상태를 판단하는 통념을 보완해 박스에서 이야기할 만한 내용이다.",
+      "decision": "선택"
+    }
+  ],
+  "picked": [
+    {
+      "source": "PubMed",
+      "source_type": "API",
+      "category_hint": "영양·회복·연구",
+      "title": "Heart rate variability versus cardiovascular function markers: sensitivity to a sustained training block in cross-training competitors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140558/",
+      "published": "2026-12-21T12:20:02.684655+09:00",
+      "summary": "[Frontiers in network physiology] BACKGROUND: Assessing allostatic load (AL) has the potential for optimizing adaptation and preventing maladaptive states (cacostasis) in athletes. Traditional AL indices (ALindex) rely on cardiovascular biomarkers like blood pressure and resting heart rate (RHR), which may lack sensitivity in healthy athletic populations. This study evaluated the cardiovascular and autonomic responses in cross-training competitors to identify which parameters accurately reflect the physiological adaptation to a high-load training block of 12 weeks of high-intensity functional training, with a focus on the cardiovascular component of AL. METHODS: A longitudinal cohort study was conducted with 27 male cross-trainers (22.44 [2.15] years; 76.05 [8.36] kg; 1.73 [0.053] m). Cardiovascular components of ALindex (systolic blood pressure [SBP], diastolic blood pressure [DBP], RHR) and heart rate variability (RMSSD, SDNN, pNN50, LF, HF, LF/HF ratio) were assessed. Data were analyzed using linear mixed models, Bayesian repeated measures, and an exploratory network physiology analysis using a non-linear Force-Directed Graph based on the Maximal Information Coefficient (MIC). RESULTS: SBP and RHR remained statistically stable (p > 0.05; BF 10 = 0.37 and 0.09, respectively). In contrast, HRV biomarkers showed significant modulation, supported by moderate Bayesian evidence (BF10 up to 8.9). RMSSD increased by 13.45 m, SDNN by 10.61 m, and pNN50 b y 7.25% (p < 0.05), reflecting active parasympathetic adaptation (Repair/Recover). The LF/HF power ratio also showed a significant increase (Δ+2.34; BF 10 = 2.12). Interestingly, DBP increased significantly (+4.3 mmHg; p = 0.007), partially refuting our hypothesis of stability for all cardiovascular markers. The network topology revealed a clear cross-system coupling, with time-domain vagal indices acting as central hubs that bridge autonomic, vascular, and training-load domains. CONCLUSION: While clinical cardiovascular markers remained stable, HRV parameters and DBP successfully captured the dynamic physiological adaptations to training load. Furthermore, the cross-system coupling demonstrates that these adaptations are not isolated phenomena, but rather an integrated physiological response. This study offers preliminary evidence that HRV may detect training-induced cardiovascular changes not captured by other clinical measures (e.g., SBP, RHR), which makes it a potential biomarker of the cardiovascular component of the athletic ALindex. However, due to the unmonitored breathing protocol, frequency-domain results (HF and LF/HF) should be interpreted with caution as potential respiratory confounders cannot be fully excluded.",
+      "fulltext_allowed": false,
+      "id": "a004",
+      "category": "영양·회복·연구",
+      "score": 5,
+      "status": "pass",
+      "attempts": 1,
+      "evidence_source": "RSS/API 요약",
+      "draft": {
+        "headline": "크로스 트레이닝 선수 12주 훈련 후 심박변이도 변화 관찰",
+        "summary": "27명의 남성 크로스 트레이너를 대상으로 12주 고강도 기능성 훈련 후 심박변이도(HRV)와 심혈관 지표 변화를 비교했다. 혈압과 안정 시 심박수는 변화가 없었으나, RMSSD, SDNN, pNN50 등 HRV 지표가 유의하게 증가해 부교감신경 적응을 반영했다. 다만, 이 연구는 호흡 조절이 없었기에 주파수 영역 결과 해석에 주의가 필요하다.",
+        "insight": "27명의 남성 크로스 트레이너 대상 소규모 연구라, 비슷한 고강도 훈련을 하는 경우 심박변이도 지표를 통해 부교감신경 적응 상태를 확인해볼 수 있다. 다만 호흡 조절 없이 측정된 결과임을 감안해야 한다.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "남성 크로스 트레이너 27명 (평균 22.44세, 76.05kg, 1.73m)",
+            "evidence_quote": "A longitudinal cohort study was conducted with 27 male cross-trainers (22.44 [2.15] years; 76.05 [8.36] kg; 1.73 [0.053] m)."
+          },
+          {
+            "label": "비교 항목",
+            "value": "심혈관 지표(SBP, DBP, RHR)와 심박변이도(RMSSD, SDNN, pNN50, LF, HF, LF/HF 비율)",
+            "evidence_quote": "Cardiovascular components of ALindex (systolic blood pressure [SBP], diastolic blood pressure [DBP], RHR) and heart rate variability (RMSSD, SDNN, pNN50, LF, HF, LF/HF ratio) were assessed."
+          },
+          {
+            "label": "주요 결과",
+            "value": "SBP와 RHR은 변화 없었으나, RMSSD 13.45m, SDNN 10.61m, pNN50 7.25% 증가, DBP 4.3mmHg 증가",
+            "evidence_quote": "SBP and RHR remained statistically stable (p > 0.05; BF 10 = 0.37 and 0.09, respectively). In contrast, HRV biomarkers showed significant modulation... RMSSD increased by 13.45 m, SDNN by 10.61 m, and pNN50 by 7.25% (p < 0.05)... DBP increased significantly (+4.3 mmHg; p = 0.007)"
+          },
+          {
+            "label": "연구 한계",
+            "value": "호흡 조절이 없어 주파수 영역 결과(HF, LF/HF) 해석에 주의 필요",
+            "evidence_quote": "due to the unmonitored breathing protocol, frequency-domain results (HF and LF/HF) should be interpreted with caution as potential respiratory confounders cannot be fully excluded."
+          }
+        ]
+      },
+      "problems": []
+    }
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "id": "a004",
+      "headline": "크로스 트레이닝 선수 12주 훈련 후 심박변이도 변화 관찰",
+      "attempt": 1,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "크로스 트레이닝 선수 12주 훈련 후 심박변이도 변화 관찰",
+        "summary": "27명의 남성 크로스 트레이너를 대상으로 12주 고강도 기능성 훈련 후 심박변이도(HRV)와 심혈관 지표 변화를 비교했다. 혈압과 안정 시 심박수는 변화가 없었으나, RMSSD, SDNN, pNN50 등 HRV 지표가 유의하게 증가해 부교감신경 적응을 반영했다. 다만, 이 연구는 호흡 조절이 없었기에 주파수 영역 결과 해석에 주의가 필요하다.",
+        "insight": "27명의 남성 크로스 트레이너 대상 소규모 연구라, 비슷한 고강도 훈련을 하는 경우 심박변이도 지표를 통해 부교감신경 적응 상태를 확인해볼 수 있다. 다만 호흡 조절 없이 측정된 결과임을 감안해야 한다.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "남성 크로스 트레이너 27명 (평균 22.44세, 76.05kg, 1.73m)",
+            "evidence_quote": "A longitudinal cohort study was conducted with 27 male cross-trainers (22.44 [2.15] years; 76.05 [8.36] kg; 1.73 [0.053] m)."
+          },
+          {
+            "label": "비교 항목",
+            "value": "심혈관 지표(SBP, DBP, RHR)와 심박변이도(RMSSD, SDNN, pNN50, LF, HF, LF/HF 비율)",
+            "evidence_quote": "Cardiovascular components of ALindex (systolic blood pressure [SBP], diastolic blood pressure [DBP], RHR) and heart rate variability (RMSSD, SDNN, pNN50, LF, HF, LF/HF ratio) were assessed."
+          },
+          {
+            "label": "주요 결과",
+            "value": "SBP와 RHR은 변화 없었으나, RMSSD 13.45m, SDNN 10.61m, pNN50 7.25% 증가, DBP 4.3mmHg 증가",
+            "evidence_quote": "SBP and RHR remained statistically stable (p > 0.05; BF 10 = 0.37 and 0.09, respectively). In contrast, HRV biomarkers showed significant modulation... RMSSD increased by 13.45 m, SDNN by 10.61 m, and pNN50 by 7.25% (p < 0.05)... DBP increased significantly (+4.3 mmHg; p = 0.007)"
+          },
+          {
+            "label": "연구 한계",
+            "value": "호흡 조절이 없어 주파수 영역 결과(HF, LF/HF) 해석에 주의 필요",
+            "evidence_quote": "due to the unmonitored breathing protocol, frequency-domain results (HF and LF/HF) should be interpreted with caution as potential respiratory confounders cannot be fully excluded."
+          }
+        ]
+      },
+      "judge_detail": {
+        "terms": [
+          {
+            "summary_term": "크로스 트레이너",
+            "source_term": "cross-trainers",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "심박변이도(HRV)",
+            "source_term": "heart rate variability (HRV)",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "혈압",
+            "source_term": "blood pressure (systolic blood pressure [SBP], diastolic blood pressure [DBP])",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "안정 시 심박수(RHR)",
+            "source_term": "resting heart rate (RHR)",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "RMSSD",
+            "source_term": "RMSSD",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "SDNN",
+            "source_term": "SDNN",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "pNN50",
+            "source_term": "pNN50",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "LF",
+            "source_term": "LF",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "HF",
+            "source_term": "HF",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "LF/HF 비율",
+            "source_term": "LF/HF ratio",
+            "correct": true,
+            "note": ""
+          }
+        ],
+        "claims": [
+          {
+            "claim": "혈압과 안정 시 심박수는 변화가 없었으나, RMSSD, SDNN, pNN50 등 HRV 지표가 유의하게 증가해 부교감신경 적응을 반영했다.",
+            "supported": true,
+            "source_quote": "SBP and RHR remained statistically stable (p > 0.05; BF 10 = 0.37 and 0.09, respectively). In contrast, HRV biomarkers showed significant modulation... RMSSD increased by 13.45 m, SDNN by 10.61 m, and pNN50 by 7.25% (p < 0.05), reflecting active parasympathetic adaptation (Repair/Recover)."
+          },
+          {
+            "claim": "다만, 이 연구는 호흡 조절이 없었기에 주파수 영역 결과 해석에 주의가 필요하다.",
+            "supported": true,
+            "source_quote": "due to the unmonitored breathing protocol, frequency-domain results (HF and LF/HF) should be interpreted with caution as potential respiratory confounders cannot be fully excluded."
+          }
+        ],
+        "study": {
+          "population": "27 male cross-trainers, average age 22.44 years, weight 76.05 kg, height 1.73 m",
+          "control_group": false,
+          "summary_generalizes": false,
+          "overclaims_effect": false
+        },
+        "insight_new_fact": {
+          "found": false,
+          "detail": "insight 내용은 연구 대상과 조건을 명확히 한 조언이며, 새로운 사실을 주장하지 않는다."
+        }
+      }
+    }
+  ],
+  "publish_result": {
+    "passed": 1,
+    "skipped": 0,
+    "sent": true,
+    "messages": 1,
+    "responses": [
+      204
+    ],
+    "payloads": [
+      {
+        "username": "크로스핏 브리핑",
+        "embeds": [
+          {
+            "title": "[영양·회복·연구] 크로스 트레이닝 선수 12주 훈련 후 심박변이도 변화 관찰",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43140558/",
+            "description": "27명의 남성 크로스 트레이너를 대상으로 12주 고강도 기능성 훈련 후 심박변이도(HRV)와 심혈관 지표 변화를 비교했다. 혈압과 안정 시 심박수는 변화가 없었으나, RMSSD, SDNN, pNN50 등 HRV 지표가 유의하게 증가해 부교감신경 적응을 반영했다. 다만, 이 연구는 호흡 조절이 없었기에 주파수 영역 결과 해석에 주의가 필요하다.\n\n**🔬 운동에 주는 의미**\n27명의 남성 크로스 트레이너 대상 소규모 연구라, 비슷한 고강도 훈련을 하는 경우 심박변이도 지표를 통해 부교감신경 적응 상태를 확인해볼 수 있다. 다만 호흡 조절 없이 측정된 결과임을 감안해야 한다.\n\n📌 **핵심 정보**\n• **연구 대상**: 남성 크로스 트레이너 27명 (평균 22.44세, 76.05kg, 1.73m)\n• **비교 항목**: 심혈관 지표(SBP, DBP, RHR)와 심박변이도(RMSSD, SDNN, pNN50, LF, HF, LF/HF 비율)\n• **주요 결과**: SBP와 RHR은 변화 없었으나, RMSSD 13.45m, SDNN 10.61m, pNN50 7.25% 증가, DBP 4.3mmHg 증가\n• **연구 한계**: 호흡 조절이 없어 주파수 영역 결과(HF, LF/HF) 해석에 주의 필요",
+            "color": 3066993,
+            "footer": {
+              "text": "출처: PubMed · 근거: RSS/API 요약"
+            }
+          }
+        ],
+        "content": "🏋️ **오늘의 크로스핏 브리핑** · 12월 21일 (월)\n오늘 고른 소식 1건 · 모든 요약은 원문 근거와 자동 대조했어요."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1068 @@
+{
+  "run_at": "2026-12-21T11:51:57.000887+09:00",
+  "options": {
+    "dry_run": true,
+    "inject_error": true
+  },
+  "selection_criteria": "취미로 운동하는 크로스핏 박스 회원이 (1) 오늘 운동에 바로 적용할 수 있거나, (2) 대회 참가·신청을 결정하는 데 필요하거나, (3) 박스에서 이야기할 만한 화제이거나, (4) 운동·영양에 대한 잘못된 상식을 근거로 바로잡아 주는 소식을 고른다. 크로스핏·기능성 피트니스와 무관하거나, 광고·홍보·회원 모집이 목적이거나, 근거 없이 주장만 있는 글은 뺀다.",
+  "collect_log": {
+    "CrossFit 공식": {
+      "raw": 1,
+      "kept": 1,
+      "dropped": {}
+    },
+    "The Barbell Spin": {
+      "raw": 10,
+      "kept": 3,
+      "dropped": {
+        "3일 이전 글": 7
+      }
+    },
+    "PubMed": {
+      "raw": 5,
+      "kept": 5,
+      "dropped": {}
+    },
+    "네이버 뉴스": {
+      "raw": 0,
+      "kept": 0,
+      "dropped": {},
+      "error": "NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음 → 건너뜀"
+    },
+    "네이버 블로그": {
+      "raw": 0,
+      "kept": 0,
+      "dropped": {},
+      "error": "NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음 → 건너뜀"
+    }
+  },
+  "selection": [
+    {
+      "id": "a000",
+      "title": "CrossFit 오늘의 WOD (2026-12-21)",
+      "source": "CrossFit 공식",
+      "category": "훈련",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 3,
+        "competition_decision": 0,
+        "box_talk": 2,
+        "myth_busting": 0
+      },
+      "total": 5,
+      "reason": "오늘 바로 박스에서 해볼 수 있는 구체적인 WOD와 난이도별 옵션을 제공하며, 운동 전략과 기술 링크가 있어 회원들이 참고하기 좋고, 박스에서 이야기할 만한 주제로 적합하다.",
+      "decision": "선택"
+    },
+    {
+      "id": "a001",
+      "title": "2027 World Fitness Championship Headed to ESPN Wide World of Sports in Orlando",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 2,
+        "box_talk": 2,
+        "myth_busting": 0
+      },
+      "total": 4,
+      "reason": "2027년 월드 피트니스 챔피언십 개최 소식으로 일반 회원이 참가할 수 있는 대회 예고이며, 박스에서 이야기할 만한 관심거리여서 점수를 부여함.",
+      "decision": "선택"
+    },
+    {
+      "id": "a002",
+      "title": "2026 World Fitness Project Season Results",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 1,
+        "box_talk": 1,
+        "myth_busting": 0
+      },
+      "total": 2,
+      "reason": "2026 World Fitness Project 시즌 결과를 알리는 기사로, 일반 회원이 참가할 수 있는 대회 일정이나 신청 정보는 없으나 대회 결과 소식으로 박스에서 이야기할 거리가 될 수 있어 일부 점수를 부여함.",
+      "decision": "탈락: 점수 2 < 기준 4"
+    },
+    {
+      "id": "a003",
+      "title": "FloElite Is Hiring a Content Creator Ahead of 2027 CrossFit Season",
+      "source": "The Barbell Spin",
+      "category": "대회",
+      "relevant": true,
+      "promotional": true,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 1,
+        "myth_busting": 0
+      },
+      "total": 1,
+      "reason": "크로스핏 관련 소식이지만 회원 대상 채용 공고로 직접적인 운동 정보나 대회 참가 정보는 없고, 홍보성 내용이 포함되어 있어 점수가 낮음.",
+      "decision": "탈락: 광고·홍보"
+    },
+    {
+      "id": "a004",
+      "title": "Effectiveness of a sport-specific exercise program for overhead athletes with unilateral subacromial shoulder pain: A pilot randomized controlled trial.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 1,
+        "competition_decision": 0,
+        "box_talk": 2,
+        "myth_busting": 2
+      },
+      "total": 5,
+      "reason": "크로스핏에서 흔한 어깨 통증에 대한 스포츠 특화 운동 프로그램의 효과를 연구해 회복과 재활에 참고할 수 있으며, 통증과 기능 개선에 대한 근거로 잘못된 재활 상식을 보완할 수 있어 박스에서 이야기할 만한 주제이다.",
+      "decision": "선택"
+    },
+    {
+      "id": "a005",
+      "title": "Effects of multicomponent exercise on immunity, antibodies, and physical activity in older adults after COVID-19 vaccination: An RCT-feasibility study.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": false,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 0,
+        "myth_busting": 0
+      },
+      "total": 0,
+      "reason": "고령자 대상 COVID-19 백신 후 면역 및 신체활동 연구로 크로스핏과 직접 관련 없고, 운동 방법이나 대회 정보가 포함되지 않아 적용이나 대화거리로 적합하지 않음.",
+      "decision": "탈락: 크로스핏과 무관"
+    },
+    {
+      "id": "a006",
+      "title": "Masticatory muscle pain, self-reported bruxism and surface electromyographic indices in CrossFit practitioners and non-practising adults: A cross-sectional study.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 0,
+        "competition_decision": 0,
+        "box_talk": 1,
+        "myth_busting": 2
+      },
+      "total": 3,
+      "reason": "크로스핏과 턱 근육 통증 및 이갈이 관련 연구로, 운동과 직접적 연관은 적으나 흔한 통증과 이갈이 상식에 근거를 보완해 회원 간 대화 소재가 될 수 있음.",
+      "decision": "탈락: 점수 3 < 기준 4"
+    },
+    {
+      "id": "a007",
+      "title": "CrossFit® for Health Promotion and Sustained Physical Activity: A Conceptual Decision-Support Framework for Individualized Exercise Management.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 1,
+        "competition_decision": 0,
+        "box_talk": 2,
+        "myth_busting": 2
+      },
+      "total": 5,
+      "reason": "CrossFit 참여자의 안전과 개인 맞춤 운동 관리를 위한 개념적 프레임워크를 제시해 박스에서 운동 적응과 건강 관리에 대해 이야기할 수 있고, 운동 강도와 참가자 준비도 간 불일치 문제를 근거로 다뤄 잘못된 상식을 보완한다.",
+      "decision": "선택"
+    },
+    {
+      "id": "a008",
+      "title": "Heart rate variability versus cardiovascular function markers: sensitivity to a sustained training block in cross-training competitors.",
+      "source": "PubMed",
+      "category": "영양·회복·연구",
+      "relevant": true,
+      "promotional": false,
+      "scores": {
+        "apply_today": 1,
+        "competition_decision": 0,
+        "box_talk": 2,
+        "myth_busting": 2
+      },
+      "total": 5,
+      "reason": "크로스 트레이닝 선수의 심박변이도(HRV)가 고강도 훈련 적응을 더 민감하게 반영한다는 연구 결과로, 회복 상태 평가에 참고할 수 있어 박스 대화거리 및 일부 잘못된 심박수 지표 신뢰도 보완에 도움이 된다.",
+      "decision": "탈락: '영양·회복·연구' 분야 2건 초과"
+    }
+  ],
+  "picked": [
+    {
+      "source": "CrossFit 공식",
+      "source_type": "사이트맵+본문",
+      "category_hint": "훈련",
+      "title": "CrossFit 오늘의 WOD (2026-12-21)",
+      "url": "https://www.crossfit.com/261221",
+      "published": "2026-12-21T11:50:15.790281+09:00",
+      "summary": "10 rounds for time of:\n25 double-unders\n5 box jumps\n1 legless rope climb to 15 feet\n♀ 24-inch box\n♂ 30-inch box\nPost time to comments.\nStimulus and Strategy:\nToday's workout moves fast and is intentionally built so the jumping piles up. The double-unders feed into the box jumps, which feed into the jump to the rope for the legless rope climb. Expect your grip to become a factor between the jump rope and the climbing rope. Aim to finish each round in 1:10 or faster, and don't get stuck on any one movement.\nIntermediate option:\n7 rounds for time of:\n25 double-unders\n5 box jumps\n1 rope climb to 15 feet\n♀ 20-inch box\n♂ 24-inch box\nBeginner option:\n5 rounds for time of:\n25 single-unders\n5 box jumps or step-ups\n2 pull-to-stands\n♀ 12-inch box\n♂ 12-inch box\nResources:\nThe Double-Under\nThe Box Jump\nThe Legless Rope Climb\nThe Rope Climb (Basket)\nThe Rope Climb (Wrapping)\nThe Single-Under\nThe Box Step-Up\nThe Pull-to-Stand\nFind a gym near you:\nView the CrossFit map\nComments on 261221\n0 Comments",
+      "fulltext_allowed": false,
+      "id": "a000",
+      "category": "훈련",
+      "score": 5,
+      "status": "pass",
+      "attempts": 2,
+      "evidence_source": "공식 페이지 본문",
+      "draft": {
+        "headline": "10라운드 점프+로프 오르기 WOD 소개",
+        "summary": "오늘 WOD는 25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기를 10라운드 빠르게 수행하는 훈련이다. 중급과 초보자용으로도 각각 7라운드와 5라운드 버전이 준비되어 있다.",
+        "insight": "초보자라면 12인치 박스에서 점프 또는 스텝업과 2회 풀-투-스탠드 동작을 포함한 5라운드 버전을 시도해 보자. 중급자는 20~24인치 박스와 로프 클라임을 포함한 7라운드 버전이 적합하다.",
+        "key_facts": [
+          {
+            "label": "운동 구성",
+            "value": "25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기",
+            "evidence_quote": "10 rounds for time of: 25 double-unders 5 box jumps 1 legless rope climb to 15 feet"
+          },
+          {
+            "label": "박스 높이",
+            "value": "여성 24인치, 남성 30인치",
+            "evidence_quote": "♀ 24-inch box ♂ 30-inch box"
+          },
+          {
+            "label": "중급 옵션",
+            "value": "7라운드, 여성 20인치 박스, 남성 24인치 박스, 1회 로프 클라임",
+            "evidence_quote": "Intermediate option: 7 rounds for time of: 25 double-unders 5 box jumps 1 rope climb to 15 feet ♀ 20-inch box ♂ 24-inch box"
+          },
+          {
+            "label": "초보 옵션",
+            "value": "5라운드, 25회 싱글언더, 5회 박스 점프 또는 스텝업, 2회 풀-투-스탠드, 12인치 박스",
+            "evidence_quote": "Beginner option: 5 rounds for time of: 25 single-unders 5 box jumps or step-ups 2 pull-to-stands ♀ 12-inch box ♂ 12-inch box"
+          }
+        ]
+      },
+      "problems": []
+    },
+    {
+      "source": "PubMed",
+      "source_type": "API",
+      "category_hint": "영양·회복·연구",
+      "title": "Effectiveness of a sport-specific exercise program for overhead athletes with unilateral subacromial shoulder pain: A pilot randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200302/",
+      "published": "2026-12-21T11:50:28.234551+09:00",
+      "summary": "[Journal of bodywork and movement therapies] BACKGROUND: Subacromial shoulder pain (SASP) is common in CrossFit® athletes due to high-velocity overhead demands, potentially leading to range of motion (ROM) deficits and strength imbalances not fully addressed by standard rehabilitation. This pilot randomized controlled trial compared a 6-week sport-specific multimodal exercise program with a scapular stability program. METHODS: Twenty-four participants with unilateral SASP were assessed at baseline, 6 weeks, and 12 weeks. The primary outcome was the Shoulder Pain and Disability Index (SPADI). Secondary outcomes included glenohumeral ROM, isometric rotator cuff strength, rate of force development (RFD), force-velocity profile, and asymmetry indices. Both groups completed 18 unsupervised sessions integrated into regular training. Data were analyzed using linear mixed models. Benjamini-Hochberg false-discovery-rate correction was applied to secondary group × time interaction tests. RESULTS: Eighteen participants completed the study and were included in the analyses. Both groups showed significant improvements over time in SPADI total (p < 0.001), pain (p < 0.001), and disability (p = 0.036), with no group or interaction effects. Significant unadjusted group × time interactions were identified for total-ROM asymmetry, external-rotation strength asymmetry, and internal-rotation RFDmax asymmetry. However, none remained statistically significant after Benjamini-Hochberg correction. CONCLUSIONS: Both programs were associated with improvements in shoulder pain and disability over time, but the sport-specific multimodal program did not demonstrate superiority over the scapular stability program. The findings are preliminary, and their clinical importance remains uncertain because of the small sample, incomplete follow-up, and imprecision of the estimates.",
+      "fulltext_allowed": false,
+      "id": "a004",
+      "category": "영양·회복·연구",
+      "score": 5,
+      "status": "pass",
+      "attempts": 1,
+      "evidence_source": "RSS/API 요약",
+      "draft": {
+        "headline": "어깨 통증 운동 프로그램 비교 연구 결과",
+        "summary": "단측 견봉하 어깨 통증이 있는 참가자 24명을 대상으로 6주간 스포츠 특화 운동과 견갑 안정화 운동을 비교했다. 두 프로그램 모두 어깨 통증과 장애 지표가 개선되었으나, 스포츠 특화 운동이 더 우수하다는 근거는 부족했다. 표본이 적고 추적 관찰이 완전하지 않아 결과 해석에 주의가 필요하다.",
+        "insight": "어깨 통증이 있는 크로스핏 회원 대상 소규모 연구라, 비슷한 통증이 있다면 재활 프로그램 선택 시 코치와 상의하며 두 가지 운동법 모두 통증 완화에 도움이 될 수 있음을 참고하자.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "단측 견봉하 어깨 통증이 있는 참가자 24명",
+            "evidence_quote": "Twenty-four participants with unilateral SASP were assessed at baseline, 6 weeks, and 12 weeks."
+          },
+          {
+            "label": "비교한 운동 프로그램",
+            "value": "6주간 스포츠 특화 다중 운동 프로그램과 견갑 안정화 프로그램",
+            "evidence_quote": "This pilot randomized controlled trial compared a 6-week sport-specific multimodal exercise program with a scapular stability program."
+          },
+          {
+            "label": "주요 결과",
+            "value": "두 프로그램 모두 어깨 통증과 장애 지표가 개선되었으나, 스포츠 특화 프로그램이 더 우수하지는 않음",
+            "evidence_quote": "Both groups showed significant improvements over time in SPADI total (p < 0.001), pain (p < 0.001), and disability (p = 0.036), with no group or interaction effects."
+          },
+          {
+            "label": "연구 한계",
+            "value": "소규모 표본, 불완전한 추적 관찰, 추정치의 부정확성",
+            "evidence_quote": "The findings are preliminary, and their clinical importance remains uncertain because of the small sample, incomplete follow-up, and imprecision of the estimates."
+          }
+        ]
+      },
+      "problems": []
+    },
+    {
+      "source": "PubMed",
+      "source_type": "API",
+      "category_hint": "영양·회복·연구",
+      "title": "CrossFit® for Health Promotion and Sustained Physical Activity: A Conceptual Decision-Support Framework for Individualized Exercise Management.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173747/",
+      "published": "2026-12-21T11:50:28.234971+09:00",
+      "summary": "[Healthcare (Basel, Switzerland)] Promoting sustained physical activity requires exercise approaches that are engaging, adaptable and responsive to individual health needs. High-intensity functional training (HIFT), including CrossFit®, may contribute to health promotion through improvements in physical fitness and body composition, alongside opportunities for social engagement; evidence for improvements in quality of life remains limited. However, combining vigorous effort, complex movements, external loads and fatigue may create a mismatch between workout demands and participant readiness. This Perspective proposes a conceptual decision-support framework designed to support safety and individualized CrossFit® participation among heterogeneous community-based adults, including those with overweight or obesity. Rather than proposing new training principles, the framework integrates participant characteristics, workout demands and monitoring responses to guide training progression, maintenance, scaling, exercise substitution and recovery. It addresses three implementation priorities: structured training planning, monitoring of fitness and health status and consistent application of progression, recovery and specificity. Accessible monitoring technologies, including wearable sensors, smartphone applications and digital readiness questionnaires, may complement participant feedback and professional judgment when adapting exercise exposure. Their specific contribution to CrossFit® safety nevertheless requires further investigation. By aligning exercise demands with individual capacity, goals and recovery, the framework aims to support sustained physical activity participation and health-related outcomes beyond workout performance. Prospective validation is required to determine its feasibility, safety and effects on adherence and health outcomes. The framework does not establish that CrossFit® is superior to other exercise modalities for weight loss or health promotion. Enjoyment and social belonging are potential facilitators, not evidence of long-term adherence.",
+      "fulltext_allowed": false,
+      "id": "a007",
+      "category": "영양·회복·연구",
+      "score": 5,
+      "status": "pass",
+      "attempts": 2,
+      "evidence_source": "RSS/API 요약",
+      "draft": {
+        "headline": "크로스핏 안전한 참여 위한 맞춤 운동 관리 틀 제안",
+        "summary": "크로스핏을 포함한 고강도 기능성 운동(HIFT)이 체력과 체성분 개선에 도움을 줄 수 있으나, 운동 강도와 참가자 준비 상태 간 불일치가 발생할 수 있다. 이에 다양한 성인, 특히 과체중 또는 비만자를 위한 안전하고 개인별 맞춤형 운동 관리 개념적 틀을 제안하며, 운동 계획, 건강 상태 모니터링, 진행 및 회복 관리가 중요하다고 강조한다. 이 틀의 실효성과 안전성은 추가 연구가 필요하다.",
+        "insight": "과체중 또는 비만인 성인 대상 연구라, 비슷한 조건이라면 운동 강도와 개인 상태를 고려해 운동 계획과 회복을 조절하는 방법을 코치와 상의할 때 참고할 수 있다.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "과체중 또는 비만을 포함한 지역사회 성인",
+            "evidence_quote": "heterogeneous community-based adults, including those with overweight or obesity"
+          },
+          {
+            "label": "비교 내용",
+            "value": "운동 참가자의 특성, 운동 요구량, 모니터링 반응을 통합한 맞춤형 운동 관리 틀",
+            "evidence_quote": "the framework integrates participant characteristics, workout demands and monitoring responses to guide training progression, maintenance, scaling, exercise substitution and recovery"
+          },
+          {
+            "label": "주요 결과",
+            "value": "운동 강도와 참가자 준비 상태 간 불일치 가능성 및 맞춤형 관리 필요성 제기",
+            "evidence_quote": "combining vigorous effort, complex movements, external loads and fatigue may create a mismatch between workout demands and participant readiness"
+          },
+          {
+            "label": "연구 한계",
+            "value": "틀의 실효성, 안전성, 건강 결과에 대한 효과는 추가 연구 필요",
+            "evidence_quote": "Prospective validation is required to determine its feasibility, safety and effects on adherence and health outcomes"
+          }
+        ]
+      },
+      "problems": []
+    },
+    {
+      "source": "The Barbell Spin",
+      "source_type": "RSS",
+      "category_hint": "대회",
+      "title": "2027 World Fitness Championship Headed to ESPN Wide World of Sports in Orlando",
+      "url": "https://thebarbellspin.com/competition/2027-world-fitness-championship-headed-to-espn-wide-world-of-sports-in-orlando/",
+      "published": "2026-12-20T16:48:23+00:00",
+      "summary": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida (it’s technically in Kissimmee, Florida…a suburb of Orlando). After two years of wrapping up the season in Copenhagen, the World Fitness Project, under its new season format, will host the grand finale in the United States. The […] The post 2027 World Fitness Championship Headed to ESPN Wide World of Sports in Orlando appeared first on The Barbell Spin .",
+      "fulltext_allowed": true,
+      "id": "a001",
+      "category": "대회",
+      "score": 4,
+      "status": "pass",
+      "attempts": 2,
+      "evidence_source": "RSS/API 요약 + 원문",
+      "draft": {
+        "headline": "2027 월드 피트니스 챔피언십, 플로리다 올랜도 개최",
+        "summary": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN 와이드 월드 오브 스포츠 컴플렉스에서 열린다. 선수들은 18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.",
+        "insight": "크로스핏 박스 회원이라면 2027년 시즌 중 WFP 시리즈 이벤트 참가를 통해 월드 피트니스 챔피언십 출전 기회를 노려볼 수 있다. 대회는 다양한 부문으로 나뉘어 진행되니 관심 있는 부문을 미리 확인해 두자.",
+        "key_facts": [
+          {
+            "label": "대회 이름",
+            "value": "2027 월드 피트니스 챔피언십",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida"
+          },
+          {
+            "label": "개최 장소",
+            "value": "미국 플로리다 올랜도 ESPN 와이드 월드 오브 스포츠 컴플렉스",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida"
+          },
+          {
+            "label": "개최 기간",
+            "value": "2027년 12월 2일부터 5일까지 4일간",
+            "evidence_quote": "The ESPN Wide World of Sports Complex will host the Pro individuals, teams, masters, duos, next gen and community divisions over four days on December 2-5, 2027."
+          },
+          {
+            "label": "참가 자격",
+            "value": "18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격 획득, 2026 시즌 상위 20위 선수는 자동 출전",
+            "evidence_quote": "Athletes will qualify for the 2027 World Fitness Championship through one of the 18 WFP Series Events throughout the calendar year. That is, if they did not finish in the top 20 of the 2026 season standings."
+          }
+        ]
+      },
+      "problems": []
+    }
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "id": "a000",
+      "headline": "오늘의 WOD: 점프와 로프 등 10라운드 훈련",
+      "attempt": 1,
+      "injected_error": true,
+      "code_problems": [
+        "근거 자료에 없는 숫자: 9999",
+        "'운동 구성'의 근거 구절이 원문에 없음: \"this sentence does not exist in the source\""
+      ],
+      "llm_problems": [
+        "근거 없는 내용: 25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기, 10라운드"
+      ],
+      "llm_error": null,
+      "outcome": "실패 → 다시 쓰기 (1/3번째 시도였음)",
+      "draft": {
+        "headline": "오늘의 WOD: 점프와 로프 등 10라운드 훈련",
+        "summary": "오늘의 운동은 25회 더블언더, 5회 박스 점프, 1회 15피트 다리 없이 로프 오르기를 10라운드 하는 구성입니다. 중급과 초보자용으로도 난이도 조절이 가능하며, 각 라운드를 1분 10초 이내에 마치는 것을 목표로 합니다. 이 소식으로 참가자 수가 9,999명으로 늘었고 세계 기록도 새로 세워졌다.",
+        "insight": "초보자는 5라운드 동안 25회 싱글언더, 5회 박스 점프 또는 스텝업, 2회 풀-투-스탠드 동작을 수행하는 버전을 시도해보자. 점프와 로프 오르기 사이에 그립이 중요한 역할을 하므로 손에 피로가 느껴진다면 휴식 시간을 조절하는 것이 좋다.",
+        "key_facts": [
+          {
+            "label": "운동 구성",
+            "value": "25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기, 10라운드",
+            "evidence_quote": "this sentence does not exist in the source"
+          },
+          {
+            "label": "박스 높이",
+            "value": "여성 24인치, 남성 30인치",
+            "evidence_quote": "♀ 24-inch box ♂ 30-inch box"
+          },
+          {
+            "label": "중급 옵션",
+            "value": "7라운드, 25회 더블언더, 5회 박스 점프, 1회 15피트 로프 오르기, 여성 20인치 박스, 남성 24인치 박스",
+            "evidence_quote": "Intermediate option: 7 rounds for time of: 25 double-unders 5 box jumps 1 rope climb to 15 feet ♀ 20-inch box ♂ 24-inch box"
+          },
+          {
+            "label": "초보 옵션",
+            "value": "5라운드, 25회 싱글언더, 5회 박스 점프 또는 스텝업, 2회 풀-투-스탠드, 여성·남성 12인치 박스",
+            "evidence_quote": "Beginner option: 5 rounds for time of: 25 single-unders 5 box jumps or step-ups 2 pull-to-stands ♀ 12-inch box ♂ 12-inch box"
+          }
+        ]
+      },
+      "judge_detail": {
+        "terms": [
+          {
+            "summary_term": "더블언더",
+            "source_term": "double-unders",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "박스 점프",
+            "source_term": "box jumps",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "다리 없이 로프 오르기",
+            "source_term": "legless rope climb",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "싱글언더",
+            "source_term": "single-unders",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "스텝업",
+            "source_term": "step-ups",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "풀-투-스탠드",
+            "source_term": "pull-to-stands",
+            "correct": true,
+            "note": ""
+          }
+        ],
+        "claims": [
+          {
+            "claim": "25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기, 10라운드",
+            "supported": false,
+            "source_quote": ""
+          },
+          {
+            "claim": "여성 24인치, 남성 30인치 박스 높이",
+            "supported": true,
+            "source_quote": "♀ 24-inch box ♂ 30-inch box"
+          },
+          {
+            "claim": "중급 옵션: 7라운드, 25회 더블언더, 5회 박스 점프, 1회 15피트 로프 오르기, 여성 20인치 박스, 남성 24인치 박스",
+            "supported": true,
+            "source_quote": "Intermediate option: 7 rounds for time of: 25 double-unders 5 box jumps 1 rope climb to 15 feet ♀ 20-inch box ♂ 24-inch box"
+          },
+          {
+            "claim": "초보 옵션: 5라운드, 25회 싱글언더, 5회 박스 점프 또는 스텝업, 2회 풀-투-스탠드, 여성·남성 12인치 박스",
+            "supported": true,
+            "source_quote": "Beginner option: 5 rounds for time of: 25 single-unders 5 box jumps or step-ups 2 pull-to-stands ♀ 12-inch box ♂ 12-inch box"
+          }
+        ],
+        "study": null,
+        "insight_new_fact": {
+          "found": false,
+          "detail": ""
+        }
+      }
+    },
+    {
+      "round": 1,
+      "id": "a004",
+      "headline": "어깨 통증 운동 프로그램 비교 연구 결과",
+      "attempt": 1,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "어깨 통증 운동 프로그램 비교 연구 결과",
+        "summary": "단측 견봉하 어깨 통증이 있는 참가자 24명을 대상으로 6주간 스포츠 특화 운동과 견갑 안정화 운동을 비교했다. 두 프로그램 모두 어깨 통증과 장애 지표가 개선되었으나, 스포츠 특화 운동이 더 우수하다는 근거는 부족했다. 표본이 적고 추적 관찰이 완전하지 않아 결과 해석에 주의가 필요하다.",
+        "insight": "어깨 통증이 있는 크로스핏 회원 대상 소규모 연구라, 비슷한 통증이 있다면 재활 프로그램 선택 시 코치와 상의하며 두 가지 운동법 모두 통증 완화에 도움이 될 수 있음을 참고하자.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "단측 견봉하 어깨 통증이 있는 참가자 24명",
+            "evidence_quote": "Twenty-four participants with unilateral SASP were assessed at baseline, 6 weeks, and 12 weeks."
+          },
+          {
+            "label": "비교한 운동 프로그램",
+            "value": "6주간 스포츠 특화 다중 운동 프로그램과 견갑 안정화 프로그램",
+            "evidence_quote": "This pilot randomized controlled trial compared a 6-week sport-specific multimodal exercise program with a scapular stability program."
+          },
+          {
+            "label": "주요 결과",
+            "value": "두 프로그램 모두 어깨 통증과 장애 지표가 개선되었으나, 스포츠 특화 프로그램이 더 우수하지는 않음",
+            "evidence_quote": "Both groups showed significant improvements over time in SPADI total (p < 0.001), pain (p < 0.001), and disability (p = 0.036), with no group or interaction effects."
+          },
+          {
+            "label": "연구 한계",
+            "value": "소규모 표본, 불완전한 추적 관찰, 추정치의 부정확성",
+            "evidence_quote": "The findings are preliminary, and their clinical importance remains uncertain because of the small sample, incomplete follow-up, and imprecision of the estimates."
+          }
+        ]
+      },
+      "judge_detail": {
+        "terms": [
+          {
+            "summary_term": "단측 견봉하 어깨 통증",
+            "source_term": "unilateral SASP (Subacromial shoulder pain)",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "스포츠 특화 다중 운동 프로그램",
+            "source_term": "sport-specific multimodal exercise program",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "견갑 안정화 프로그램",
+            "source_term": "scapular stability program",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "어깨 통증과 장애 지표",
+            "source_term": "Shoulder Pain and Disability Index (SPADI)",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "ROM",
+            "source_term": "range of motion (ROM)",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "회전근개",
+            "source_term": "rotator cuff",
+            "correct": true,
+            "note": ""
+          }
+        ],
+        "claims": [
+          {
+            "claim": "단측 견봉하 어깨 통증이 있는 참가자 24명을 대상으로 6주간 스포츠 특화 운동과 견갑 안정화 운동을 비교했다.",
+            "supported": true,
+            "source_quote": "Twenty-four participants with unilateral SASP were assessed at baseline, 6 weeks, and 12 weeks. This pilot randomized controlled trial compared a 6-week sport-specific multimodal exercise program with a scapular stability program."
+          },
+          {
+            "claim": "두 프로그램 모두 어깨 통증과 장애 지표가 개선되었으나, 스포츠 특화 운동이 더 우수하다는 근거는 부족했다.",
+            "supported": true,
+            "source_quote": "Both groups showed significant improvements over time in SPADI total (p < 0.001), pain (p < 0.001), and disability (p = 0.036), with no group or interaction effects."
+          },
+          {
+            "claim": "표본이 적고 추적 관찰이 완전하지 않아 결과 해석에 주의가 필요하다.",
+            "supported": true,
+            "source_quote": "The findings are preliminary, and their clinical importance remains uncertain because of the small sample, incomplete follow-up, and imprecision of the estimates."
+          }
+        ],
+        "study": {
+          "population": "Twenty-four participants with unilateral subacromial shoulder pain (SASP)",
+          "control_group": false,
+          "summary_generalizes": false,
+          "overclaims_effect": false
+        },
+        "insight_new_fact": {
+          "found": false,
+          "detail": "Insight appropriately suggests cautious interpretation and consultation with a coach, consistent with the study's preliminary findings and limitations."
+        }
+      }
+    },
+    {
+      "round": 1,
+      "id": "a007",
+      "headline": "크로스핏과 지속적 신체활동 관리 개념틀 제안",
+      "attempt": 1,
+      "injected_error": false,
+      "code_problems": [
+        "'주요 결과'의 근거 구절이 원문에 없음: \"may contribute to health promotion through improvements in p\""
+      ],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "실패 → 다시 쓰기 (1/3번째 시도였음)",
+      "draft": {
+        "headline": "크로스핏과 지속적 신체활동 관리 개념틀 제안",
+        "summary": "크로스핏을 포함한 고강도 기능성 운동이 체력과 체성분 개선에 도움을 줄 수 있으나, 삶의 질 향상에 대한 증거는 제한적이다. 다양한 성인, 특히 과체중 또는 비만자를 대상으로 한 운동 요구와 개인 준비 상태 간 불일치를 줄이기 위해 개별 맞춤형 운동 관리 개념틀이 제안되었다. 이 틀은 운동 계획, 체력 및 건강 상태 모니터링, 운동 진행과 회복 적용을 포함하며, 향후 안전성과 효과 검증이 필요하다.",
+        "insight": "과체중 또는 비만인 일반 성인 대상 개념틀 연구라, 비슷한 조건이라면 운동 강도와 회복 상태를 스스로 점검하며 운동량을 조절하는 데 참고할 수 있다.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "이질적인 지역사회 성인, 과체중 또는 비만 포함",
+            "evidence_quote": "heterogeneous community-based adults, including those with overweight or obesity"
+          },
+          {
+            "label": "비교 내용",
+            "value": "운동 요구와 참가자 준비 상태의 불일치 해소를 위한 개별 맞춤형 운동 관리 틀 제안",
+            "evidence_quote": "combining vigorous effort, complex movements, external loads and fatigue may create a mismatch between workout demands and participant readiness"
+          },
+          {
+            "label": "주요 결과",
+            "value": "체력과 체성분 개선 가능성, 삶의 질 개선 증거는 제한적",
+            "evidence_quote": "may contribute to health promotion through improvements in physical fitness and body composition; evidence for improvements in quality of life remains limited"
+          },
+          {
+            "label": "연구 한계",
+            "value": "안전성, 지속성, 건강 결과에 대한 전향적 검증 필요",
+            "evidence_quote": "Prospective validation is required to determine its feasibility, safety and effects on adherence and health outcomes"
+          }
+        ]
+      },
+      "judge_detail": {
+        "terms": [],
+        "claims": [
+          {
+            "claim": "크로스핏을 포함한 고강도 기능성 운동이 체력과 체성분 개선에 도움을 줄 수 있으나, 삶의 질 향상에 대한 증거는 제한적이다.",
+            "supported": true,
+            "source_quote": "may contribute to health promotion through improvements in physical fitness and body composition; evidence for improvements in quality of life remains limited"
+          },
+          {
+            "claim": "다양한 성인, 특히 과체중 또는 비만자를 대상으로 한 운동 요구와 개인 준비 상태 간 불일치를 줄이기 위해 개별 맞춤형 운동 관리 개념틀이 제안되었다.",
+            "supported": true,
+            "source_quote": "combining vigorous effort, complex movements, external loads and fatigue may create a mismatch between workout demands and participant readiness. This Perspective proposes a conceptual decision-support framework designed to support safety and individualized CrossFit® participation among heterogeneous community-based adults, including those with overweight or obesity"
+          },
+          {
+            "claim": "이 틀은 운동 계획, 체력 및 건강 상태 모니터링, 운동 진행과 회복 적용을 포함하며, 향후 안전성과 효과 검증이 필요하다.",
+            "supported": true,
+            "source_quote": "It addresses three implementation priorities: structured training planning, monitoring of fitness and health status and consistent application of progression, recovery and specificity. Prospective validation is required to determine its feasibility, safety and effects on adherence and health outcomes"
+          }
+        ],
+        "study": {
+          "population": "heterogeneous community-based adults, including those with overweight or obesity",
+          "control_group": false,
+          "summary_generalizes": false,
+          "overclaims_effect": false
+        },
+        "insight_new_fact": {
+          "found": false,
+          "detail": "Insight appropriately suggests conditional applicability ('비슷한 조건이라면') based on the study population and does not claim new unsupported facts."
+        }
+      }
+    },
+    {
+      "round": 1,
+      "id": "a001",
+      "headline": "2027 월드 피트니스 챔피언십, 플로리다 올랜도 개최",
+      "attempt": 1,
+      "injected_error": false,
+      "code_problems": [
+        "'대회 이름' 값이 한국어가 아님(원문 복사): \"2027 World Fitness Championship\"",
+        "'개최 장소' 값이 한국어가 아님(원문 복사): \"ESPN Wide World of Sports Complex, Orlan\""
+      ],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "실패 → 다시 쓰기 (1/3번째 시도였음)",
+      "draft": {
+        "headline": "2027 월드 피트니스 챔피언십, 플로리다 올랜도 개최",
+        "summary": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN Wide World of Sports Complex에서 열린다. 선수들은 18개 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.",
+        "insight": "취미로 운동하는 회원이라면 2027년 대회 출전 자격을 얻으려면 18개 WFP 시리즈 이벤트 중 하나에 참가해 성적을 내야 한다는 점을 기억해 두자.",
+        "key_facts": [
+          {
+            "label": "대회 이름",
+            "value": "2027 World Fitness Championship",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida"
+          },
+          {
+            "label": "개최 장소",
+            "value": "ESPN Wide World of Sports Complex, Orlando, Florida",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida (it’s technically in Kissimmee, Florida…a suburb of Orlando)."
+          },
+          {
+            "label": "개최 기간",
+            "value": "2027년 12월 2일~5일, 4일간",
+            "evidence_quote": "The ESPN Wide World of Sports Complex will host the Pro individuals, teams, masters, duos, next gen and community divisions over four days on December 2-5, 2027."
+          },
+          {
+            "label": "참가 자격",
+            "value": "18개 WFP 시리즈 이벤트 중 하나를 통해 자격 획득, 2026 시즌 상위 20위 선수는 자동 출전",
+            "evidence_quote": "Athletes will qualify for the 2027 World Fitness Championship through one of the 18 WFP Series Events throughout the calendar year. That is, if they did not finish in the top 20 of the 2026 season standings."
+          }
+        ]
+      },
+      "judge_detail": {
+        "terms": [],
+        "claims": [
+          {
+            "claim": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN Wide World of Sports Complex에서 열린다.",
+            "supported": true,
+            "source_quote": "The ESPN Wide World of Sports Complex will host the Pro individuals, teams, masters, duos, next gen and community divisions over four days on December 2-5, 2027."
+          },
+          {
+            "claim": "선수들은 18개 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.",
+            "supported": true,
+            "source_quote": "Athletes will qualify for the 2027 World Fitness Championship through one of the 18 WFP Series Events throughout the calendar year. That is, if they did not finish in the top 20 of the 2026 season standings."
+          }
+        ],
+        "study": null,
+        "insight_new_fact": {
+          "found": false,
+          "detail": "insight 내용은 요약된 사실을 바탕으로 한 조언으로, 근거 자료에 명시적 언급은 없으나 사실 왜곡은 아님."
+        }
+      }
+    },
+    {
+      "round": 2,
+      "id": "a000",
+      "headline": "10라운드 점프+로프 오르기 WOD 소개",
+      "attempt": 2,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "10라운드 점프+로프 오르기 WOD 소개",
+        "summary": "오늘 WOD는 25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기를 10라운드 빠르게 수행하는 훈련이다. 중급과 초보자용으로도 각각 7라운드와 5라운드 버전이 준비되어 있다.",
+        "insight": "초보자라면 12인치 박스에서 점프 또는 스텝업과 2회 풀-투-스탠드 동작을 포함한 5라운드 버전을 시도해 보자. 중급자는 20~24인치 박스와 로프 클라임을 포함한 7라운드 버전이 적합하다.",
+        "key_facts": [
+          {
+            "label": "운동 구성",
+            "value": "25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기",
+            "evidence_quote": "10 rounds for time of: 25 double-unders 5 box jumps 1 legless rope climb to 15 feet"
+          },
+          {
+            "label": "박스 높이",
+            "value": "여성 24인치, 남성 30인치",
+            "evidence_quote": "♀ 24-inch box ♂ 30-inch box"
+          },
+          {
+            "label": "중급 옵션",
+            "value": "7라운드, 여성 20인치 박스, 남성 24인치 박스, 1회 로프 클라임",
+            "evidence_quote": "Intermediate option: 7 rounds for time of: 25 double-unders 5 box jumps 1 rope climb to 15 feet ♀ 20-inch box ♂ 24-inch box"
+          },
+          {
+            "label": "초보 옵션",
+            "value": "5라운드, 25회 싱글언더, 5회 박스 점프 또는 스텝업, 2회 풀-투-스탠드, 12인치 박스",
+            "evidence_quote": "Beginner option: 5 rounds for time of: 25 single-unders 5 box jumps or step-ups 2 pull-to-stands ♀ 12-inch box ♂ 12-inch box"
+          }
+        ]
+      },
+      "judge_detail": {
+        "terms": [
+          {
+            "summary_term": "더블언더",
+            "source_term": "double-unders",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "박스 점프",
+            "source_term": "box jumps",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "다리 없이 15피트 로프 오르기",
+            "source_term": "legless rope climb to 15 feet",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "로프 클라임",
+            "source_term": "rope climb",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "싱글언더",
+            "source_term": "single-unders",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "스텝업",
+            "source_term": "step-ups",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "풀-투-스탠드",
+            "source_term": "pull-to-stands",
+            "correct": true,
+            "note": ""
+          }
+        ],
+        "claims": [
+          {
+            "claim": "25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기",
+            "supported": true,
+            "source_quote": "10 rounds for time of: 25 double-unders 5 box jumps 1 legless rope climb to 15 feet"
+          },
+          {
+            "claim": "여성 24인치, 남성 30인치 박스 높이",
+            "supported": true,
+            "source_quote": "♀ 24-inch box ♂ 30-inch box"
+          },
+          {
+            "claim": "중급 옵션은 7라운드, 여성 20인치 박스, 남성 24인치 박스, 1회 로프 클라임",
+            "supported": true,
+            "source_quote": "Intermediate option: 7 rounds for time of: 25 double-unders 5 box jumps 1 rope climb to 15 feet ♀ 20-inch box ♂ 24-inch box"
+          },
+          {
+            "claim": "초보 옵션은 5라운드, 25회 싱글언더, 5회 박스 점프 또는 스텝업, 2회 풀-투-스탠드, 12인치 박스",
+            "supported": true,
+            "source_quote": "Beginner option: 5 rounds for time of: 25 single-unders 5 box jumps or step-ups 2 pull-to-stands ♀ 12-inch box ♂ 12-inch box"
+          }
+        ],
+        "study": null,
+        "insight_new_fact": {
+          "found": false,
+          "detail": "인사이트는 근거 자료에 명확히 제시된 초보자 및 중급자 옵션을 요약한 내용임"
+        }
+      }
+    },
+    {
+      "round": 2,
+      "id": "a007",
+      "headline": "크로스핏 안전한 참여 위한 맞춤 운동 관리 틀 제안",
+      "attempt": 2,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "크로스핏 안전한 참여 위한 맞춤 운동 관리 틀 제안",
+        "summary": "크로스핏을 포함한 고강도 기능성 운동(HIFT)이 체력과 체성분 개선에 도움을 줄 수 있으나, 운동 강도와 참가자 준비 상태 간 불일치가 발생할 수 있다. 이에 다양한 성인, 특히 과체중 또는 비만자를 위한 안전하고 개인별 맞춤형 운동 관리 개념적 틀을 제안하며, 운동 계획, 건강 상태 모니터링, 진행 및 회복 관리가 중요하다고 강조한다. 이 틀의 실효성과 안전성은 추가 연구가 필요하다.",
+        "insight": "과체중 또는 비만인 성인 대상 연구라, 비슷한 조건이라면 운동 강도와 개인 상태를 고려해 운동 계획과 회복을 조절하는 방법을 코치와 상의할 때 참고할 수 있다.",
+        "key_facts": [
+          {
+            "label": "연구 대상",
+            "value": "과체중 또는 비만을 포함한 지역사회 성인",
+            "evidence_quote": "heterogeneous community-based adults, including those with overweight or obesity"
+          },
+          {
+            "label": "비교 내용",
+            "value": "운동 참가자의 특성, 운동 요구량, 모니터링 반응을 통합한 맞춤형 운동 관리 틀",
+            "evidence_quote": "the framework integrates participant characteristics, workout demands and monitoring responses to guide training progression, maintenance, scaling, exercise substitution and recovery"
+          },
+          {
+            "label": "주요 결과",
+            "value": "운동 강도와 참가자 준비 상태 간 불일치 가능성 및 맞춤형 관리 필요성 제기",
+            "evidence_quote": "combining vigorous effort, complex movements, external loads and fatigue may create a mismatch between workout demands and participant readiness"
+          },
+          {
+            "label": "연구 한계",
+            "value": "틀의 실효성, 안전성, 건강 결과에 대한 효과는 추가 연구 필요",
+            "evidence_quote": "Prospective validation is required to determine its feasibility, safety and effects on adherence and health outcomes"
+          }
+        ]
+      },
+      "judge_detail": {
+        "terms": [
+          {
+            "summary_term": "고강도 기능성 운동(HIFT)",
+            "source_term": "High-intensity functional training (HIFT)",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "크로스핏",
+            "source_term": "CrossFit®",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "운동 강도",
+            "source_term": "vigorous effort",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "운동 요구량",
+            "source_term": "workout demands",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "운동 참가자 준비 상태",
+            "source_term": "participant readiness",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "운동 계획",
+            "source_term": "training progression, maintenance, scaling, exercise substitution and recovery",
+            "correct": true,
+            "note": "운동 계획과 관련된 여러 요소를 포괄함"
+          },
+          {
+            "summary_term": "건강 상태 모니터링",
+            "source_term": "monitoring responses",
+            "correct": true,
+            "note": ""
+          },
+          {
+            "summary_term": "회복 관리",
+            "source_term": "recovery",
+            "correct": true,
+            "note": ""
+          }
+        ],
+        "claims": [
+          {
+            "claim": "크로스핏을 포함한 고강도 기능성 운동(HIFT)이 체력과 체성분 개선에 도움을 줄 수 있다.",
+            "supported": true,
+            "source_quote": "High-intensity functional training (HIFT), including CrossFit®, may contribute to health promotion through improvements in physical fitness and body composition"
+          },
+          {
+            "claim": "운동 강도와 참가자 준비 상태 간 불일치가 발생할 수 있다.",
+            "supported": true,
+            "source_quote": "combining vigorous effort, complex movements, external loads and fatigue may create a mismatch between workout demands and participant readiness"
+          },
+          {
+            "claim": "다양한 성인, 특히 과체중 또는 비만자를 위한 안전하고 개인별 맞춤형 운동 관리 개념적 틀을 제안한다.",
+            "supported": true,
+            "source_quote": "This Perspective proposes a conceptual decision-support framework designed to support safety and individualized CrossFit® participation among heterogeneous community-based adults, including those with overweight or obesity"
+          },
+          {
+            "claim": "운동 계획, 건강 상태 모니터링, 진행 및 회복 관리가 중요하다고 강조한다.",
+            "supported": true,
+            "source_quote": "It addresses three implementation priorities: structured training planning, monitoring of fitness and health status and consistent application of progression, recovery and specificity"
+          },
+          {
+            "claim": "이 틀의 실효성과 안전성은 추가 연구가 필요하다.",
+            "supported": true,
+            "source_quote": "Prospective validation is required to determine its feasibility, safety and effects on adherence and health outcomes"
+          }
+        ],
+        "study": {
+          "population": "heterogeneous community-based adults, including those with overweight or obesity",
+          "control_group": false,
+          "summary_generalizes": false,
+          "overclaims_effect": false
+        },
+        "insight_new_fact": {
+          "found": false,
+          "detail": "인사이트는 근거 자료의 연구 대상과 조건을 반영하여 운동 계획과 회복 조절 시 코치와 상의할 수 있음을 제안하며, 근거 자료의 내용을 벗어나지 않는다."
+        }
+      }
+    },
+    {
+      "round": 2,
+      "id": "a001",
+      "headline": "2027 월드 피트니스 챔피언십, 플로리다 올랜도 개최",
+      "attempt": 2,
+      "injected_error": false,
+      "code_problems": [],
+      "llm_problems": [],
+      "llm_error": null,
+      "outcome": "통과",
+      "draft": {
+        "headline": "2027 월드 피트니스 챔피언십, 플로리다 올랜도 개최",
+        "summary": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN 와이드 월드 오브 스포츠 컴플렉스에서 열린다. 선수들은 18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.",
+        "insight": "크로스핏 박스 회원이라면 2027년 시즌 중 WFP 시리즈 이벤트 참가를 통해 월드 피트니스 챔피언십 출전 기회를 노려볼 수 있다. 대회는 다양한 부문으로 나뉘어 진행되니 관심 있는 부문을 미리 확인해 두자.",
+        "key_facts": [
+          {
+            "label": "대회 이름",
+            "value": "2027 월드 피트니스 챔피언십",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida"
+          },
+          {
+            "label": "개최 장소",
+            "value": "미국 플로리다 올랜도 ESPN 와이드 월드 오브 스포츠 컴플렉스",
+            "evidence_quote": "The 2027 World Fitness Championship will be at the ESPN Wide World of Sports Complex in Orlando, Florida"
+          },
+          {
+            "label": "개최 기간",
+            "value": "2027년 12월 2일부터 5일까지 4일간",
+            "evidence_quote": "The ESPN Wide World of Sports Complex will host the Pro individuals, teams, masters, duos, next gen and community divisions over four days on December 2-5, 2027."
+          },
+          {
+            "label": "참가 자격",
+            "value": "18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격 획득, 2026 시즌 상위 20위 선수는 자동 출전",
+            "evidence_quote": "Athletes will qualify for the 2027 World Fitness Championship through one of the 18 WFP Series Events throughout the calendar year. That is, if they did not finish in the top 20 of the 2026 season standings."
+          }
+        ]
+      },
+      "judge_detail": {
+        "terms": [],
+        "claims": [
+          {
+            "claim": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN 와이드 월드 오브 스포츠 컴플렉스에서 열린다.",
+            "supported": true,
+            "source_quote": "The ESPN Wide World of Sports Complex will host the Pro individuals, teams, masters, duos, next gen and community divisions over four days on December 2-5, 2027."
+          },
+          {
+            "claim": "선수들은 18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.",
+            "supported": true,
+            "source_quote": "Athletes will qualify for the 2027 World Fitness Championship through one of the 18 WFP Series Events throughout the calendar year. That is, if they did not finish in the top 20 of the 2026 season standings."
+          }
+        ],
+        "study": null,
+        "insight_new_fact": {
+          "found": false,
+          "detail": "Insight suggests that CrossFit box members can try to qualify via WFP series events and advises checking divisions, which is a reasonable inference but not explicitly stated as a new fact in the source."
+        }
+      }
+    }
+  ],
+  "publish_result": {
+    "passed": 4,
+    "skipped": 0,
+    "sent": false,
+    "messages": 1,
+    "responses": [],
+    "dry_run": true,
+    "payloads": [
+      {
+        "username": "크로스핏 브리핑",
+        "embeds": [
+          {
+            "title": "[훈련] 10라운드 점프+로프 오르기 WOD 소개",
+            "url": "https://www.crossfit.com/261221",
+            "description": "오늘 WOD는 25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기를 10라운드 빠르게 수행하는 훈련이다. 중급과 초보자용으로도 각각 7라운드와 5라운드 버전이 준비되어 있다.\n\n💡 **나에게 의미**\n초보자라면 12인치 박스에서 점프 또는 스텝업과 2회 풀-투-스탠드 동작을 포함한 5라운드 버전을 시도해 보자. 중급자는 20~24인치 박스와 로프 클라임을 포함한 7라운드 버전이 적합하다.\n\n📌 **핵심 정보**\n• **운동 구성**: 25회 더블언더, 5회 박스 점프, 1회 다리 없이 15피트 로프 오르기\n• **박스 높이**: 여성 24인치, 남성 30인치\n• **중급 옵션**: 7라운드, 여성 20인치 박스, 남성 24인치 박스, 1회 로프 클라임\n• **초보 옵션**: 5라운드, 25회 싱글언더, 5회 박스 점프 또는 스텝업, 2회 풀-투-스탠드, 12인치 박스",
+            "color": 3447003,
+            "footer": {
+              "text": "출처: CrossFit 공식 · 근거: 공식 페이지 본문"
+            }
+          },
+          {
+            "title": "[영양·회복·연구] 어깨 통증 운동 프로그램 비교 연구 결과",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43200302/",
+            "description": "단측 견봉하 어깨 통증이 있는 참가자 24명을 대상으로 6주간 스포츠 특화 운동과 견갑 안정화 운동을 비교했다. 두 프로그램 모두 어깨 통증과 장애 지표가 개선되었으나, 스포츠 특화 운동이 더 우수하다는 근거는 부족했다. 표본이 적고 추적 관찰이 완전하지 않아 결과 해석에 주의가 필요하다.\n\n💡 **나에게 의미**\n어깨 통증이 있는 크로스핏 회원 대상 소규모 연구라, 비슷한 통증이 있다면 재활 프로그램 선택 시 코치와 상의하며 두 가지 운동법 모두 통증 완화에 도움이 될 수 있음을 참고하자.\n\n📌 **핵심 정보**\n• **연구 대상**: 단측 견봉하 어깨 통증이 있는 참가자 24명\n• **비교한 운동 프로그램**: 6주간 스포츠 특화 다중 운동 프로그램과 견갑 안정화 프로그램\n• **주요 결과**: 두 프로그램 모두 어깨 통증과 장애 지표가 개선되었으나, 스포츠 특화 프로그램이 더 우수하지는 않음\n• **연구 한계**: 소규모 표본, 불완전한 추적 관찰, 추정치의 부정확성",
+            "color": 3066993,
+            "footer": {
+              "text": "출처: PubMed · 근거: RSS/API 요약"
+            }
+          },
+          {
+            "title": "[영양·회복·연구] 크로스핏 안전한 참여 위한 맞춤 운동 관리 틀 제안",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43173747/",
+            "description": "크로스핏을 포함한 고강도 기능성 운동(HIFT)이 체력과 체성분 개선에 도움을 줄 수 있으나, 운동 강도와 참가자 준비 상태 간 불일치가 발생할 수 있다. 이에 다양한 성인, 특히 과체중 또는 비만자를 위한 안전하고 개인별 맞춤형 운동 관리 개념적 틀을 제안하며, 운동 계획, 건강 상태 모니터링, 진행 및 회복 관리가 중요하다고 강조한다. 이 틀의 실효성과 안전성은 추가 연구가 필요하다.\n\n💡 **나에게 의미**\n과체중 또는 비만인 성인 대상 연구라, 비슷한 조건이라면 운동 강도와 개인 상태를 고려해 운동 계획과 회복을 조절하는 방법을 코치와 상의할 때 참고할 수 있다.\n\n📌 **핵심 정보**\n• **연구 대상**: 과체중 또는 비만을 포함한 지역사회 성인\n• **비교 내용**: 운동 참가자의 특성, 운동 요구량, 모니터링 반응을 통합한 맞춤형 운동 관리 틀\n• **주요 결과**: 운동 강도와 참가자 준비 상태 간 불일치 가능성 및 맞춤형 관리 필요성 제기\n• **연구 한계**: 틀의 실효성, 안전성, 건강 결과에 대한 효과는 추가 연구 필요",
+            "color": 3066993,
+            "footer": {
+              "text": "출처: PubMed · 근거: RSS/API 요약"
+            }
+          },
+          {
+            "title": "[대회] 2027 월드 피트니스 챔피언십, 플로리다 올랜도 개최",
+            "url": "https://thebarbellspin.com/competition/2027-world-fitness-championship-headed-to-espn-wide-world-of-sports-in-orlando/",
+            "description": "2027년 월드 피트니스 챔피언십이 12월 2일부터 5일까지 미국 플로리다 올랜도의 ESPN 와이드 월드 오브 스포츠 컴플렉스에서 열린다. 선수들은 18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격을 얻으며, 2026 시즌 상위 20위 이내 선수는 자동 출전한다.\n\n💡 **나에게 의미**\n크로스핏 박스 회원이라면 2027년 시즌 중 WFP 시리즈 이벤트 참가를 통해 월드 피트니스 챔피언십 출전 기회를 노려볼 수 있다. 대회는 다양한 부문으로 나뉘어 진행되니 관심 있는 부문을 미리 확인해 두자.\n\n📌 **핵심 정보**\n• **대회 이름**: 2027 월드 피트니스 챔피언십\n• **개최 장소**: 미국 플로리다 올랜도 ESPN 와이드 월드 오브 스포츠 컴플렉스\n• **개최 기간**: 2027년 12월 2일부터 5일까지 4일간\n• **참가 자격**: 18개의 WFP 시리즈 이벤트 중 하나를 통해 출전 자격 획득, 2026 시즌 상위 20위 선수는 자동 출전",
+            "color": 15158332,
+            "footer": {
+              "text": "출처: The Barbell Spin · 근거: RSS/API 요약 + 원문"
+            }
+          }
+        ],
+        "content": "🏋️ **오늘의 크로스핏 브리핑** · 12월 21일 (월)\n오늘 고른 소식 4건 · 모든 요약은 원문 근거와 자동 대조했어요."
+      }
+    ]
+  }
+}
